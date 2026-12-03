@@ -48,7 +48,6 @@
   const nav = $('#nav');
   const progress = $('.progress');
   const menuBtn = $('.menu-toggle');
-  let lastY = window.scrollY;
   let ticking = false;
 
   const setMenu = (open) => {
@@ -62,9 +61,8 @@
 
   const onScroll = () => {
     const y = window.scrollY;
+    // The top bar stays visible on the long page so every section is one click away.
     nav.classList.toggle('is-scrolled', y > 10);
-    if (!nav.classList.contains('is-open')) nav.classList.toggle('is-hidden', y > lastY && y > 600);
-    lastY = y;
     const h = root.scrollHeight - window.innerHeight;
     progress.style.setProperty('--sp', h > 0 ? (y / h).toFixed(4) : 0);
     updateTimeline();

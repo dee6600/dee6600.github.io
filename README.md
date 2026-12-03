@@ -6,17 +6,24 @@ Live at **https://dee6600.github.io/** once published (see below).
 
 A static site with no build step: plain HTML, CSS and vanilla JavaScript.
 
-## Pages
+## What's on the page
 
-| Page | What it shows |
+One scrolling page, `index.html`, with a sticky top bar that jumps to each section and highlights where you are.
+
+| Section | What it shows |
 | --- | --- |
-| `index.html` | Hero with the animated quadrotor fault-recovery drawing, about and audience switcher (Researcher / Hiring team / Client), five highlighted projects, client list, links into the other pages |
-| `projects.html` | 14 projects with filters. Each card opens a case study (challenge, approach, outcome, photos and videos) |
-| `research.html` | Research direction, the rotor-fault study with Isaac Sim videos, the hand-detection adapter study, and field notes on what broke and what was done about it |
-| `publications.html` | Manuscripts, journal article and reports, with "copy citation" |
-| `experience.html` | Timeline from B.Tech to now, skills tied to projects, capability matrix, recognition and courses |
-| `contact.html` | Email, LinkedIn, GitHub, the four downloadable documents, and services for clients |
-| `404.html` | Page shown for broken links |
+| Hero | Animated quadrotor drawing that plays the rotor-fault story, 5+ years of experience at a glance |
+| About | Bio, an audience switcher (Researcher / Hiring team / Client), numbers from the work, client list |
+| Projects | 14 projects with filters. Each card opens a case study (challenge, approach, outcome, photos and videos) |
+| Research | Research direction, the rotor-fault study with Isaac Sim videos, and the hand-detection adapter study |
+| Field notes | What broke and what was done about it, including negative results |
+| Journey | Timeline from B.Tech to now |
+| Skills | Skill groups tied to projects, a capability matrix, tool marquee |
+| Publications | Manuscripts, journal article and reports with "copy citation", recognition and courses |
+| Services | For clients: service areas and how engagements work |
+| Contact | Email, LinkedIn, GitHub and the four downloadable documents |
+
+`404.html` is shown for broken links.
 
 The theme is light by default. The toggle in the top bar switches to dark, and the choice is remembered in the browser.
 
@@ -28,7 +35,7 @@ The home page switcher reads a `?for=` parameter, so you can send each audience 
 - Recruiters and hiring managers: `https://dee6600.github.io/?for=hiring`
 - Clients: `https://dee6600.github.io/?for=client`
 
-Each case study has its own link, for example `https://dee6600.github.io/projects.html#case-wheelme` or `projects.html#case-traffic`. Studies on the research page have anchors too: `research.html#rotor-faults`, `research.html#hand-adapter`, `research.html#notes`.
+Each case study has its own link, for example `https://dee6600.github.io/#case-wheelme` or `#case-traffic`. Section links work too: `#work`, `#research`, `#publications`, `#contact`.
 
 ## Publish on GitHub Pages
 
@@ -55,10 +62,7 @@ Then open http://localhost:4173.
 
 ## Editing
 
-Each page is a complete HTML file. The top bar, footer and icon sprite are repeated in every page, so a change to the navigation has to be made in all six.
-
-- **Projects:** each project is an `<article class="card">` in `projects.html` with a matching `<template id="case-…">` holding its case study. `data-tags` on a card sets which filters it appears under: `robotics aerial vision ml industry health space`. To add one, copy an existing card and template and give both a new `case-…` id.
-- **Home highlights:** the five cards in `#highlights` of `index.html` link to case studies and research anchors.
+- **Content:** all of it is in `index.html`. Each project is an `<article class="card">` in the `#work` section with a matching `<template id="case-…">` holding its case study. `data-tags` on a card sets which filters it appears under: `robotics aerial vision ml industry health space`. To add one, copy an existing card and template and give both a new `case-…` id.
 - **Styles:** `assets/css/style.css`. Colour tokens are at the top (`:root` for light, `:root[data-theme="dark"]` for dark), then one block per section.
 - **Behaviour:** `assets/js/main.js` runs the animations and interactions. The rotating hero phrases are in the `phrases` array.
 
@@ -71,7 +75,7 @@ Other files:
 ## Third-party content
 
 - Fonts come from Google Fonts.
-- The Isaac Sim videos on the home and research pages are served from the `aero-safe-rl-site` GitHub Pages site.
+- The Isaac Sim videos in the research section are served from the `aero-safe-rl-site` GitHub Pages site.
 - YouTube videos in the DWA case study load only when the visitor presses play, through `youtube-nocookie.com`. Until then only the thumbnail is fetched from `i.ytimg.com`.
 
 ## Accessibility and performance

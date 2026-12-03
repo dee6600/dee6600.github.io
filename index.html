@@ -4,24 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Durgesh Reddiyar · Robotics Researcher &amp; Engineer</title>
-<meta name="description" content="Durgesh Reddiyar builds safe robot autonomy with reinforcement learning, and deployed autonomous mobile robots for GM, Stellantis, Lear and Webasto. Projects, research, papers and CV.">
+<meta name="description" content="Durgesh Reddiyar builds safe and secure robot autonomy with reinforcement learning. M.S. Robotics (Arizona State University), 5+ years of professional experience, including two years deploying autonomous mobile robots in automotive plants. Research, projects, publications and CV.">
 <meta name="author" content="Durgesh Sanjivkumar Reddiyar">
 <link rel="canonical" href="https://dee6600.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Durgesh Reddiyar">
 <meta property="og:title" content="Durgesh Reddiyar · Robotics Researcher & Engineer">
-<meta property="og:description" content="Durgesh Reddiyar builds safe robot autonomy with reinforcement learning, and deployed autonomous mobile robots for GM, Stellantis, Lear and Webasto. Projects, research, papers and CV.">
+<meta property="og:description" content="Safe and secure robot autonomy with reinforcement learning. Rotor-fault recovery for PX4 drones, AMR safety in automotive plants, perception and ML systems.">
 <meta property="og:url" content="https://dee6600.github.io/">
 <meta property="og:image" content="https://dee6600.github.io/assets/img/og-card.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#F5F6F2">
+<meta name="theme-color" content="#F5F6F2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#091425" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/style.css?v=2">
 <script>
   document.documentElement.classList.add('js');
   try { var t = localStorage.getItem('theme'); if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
@@ -68,7 +69,7 @@
 
 <header class="nav" id="nav">
   <div class="wrap nav__inner">
-    <a class="brand" href="index.html" aria-label="Durgesh Reddiyar, back to top">
+    <a class="brand" href="#top" aria-label="Durgesh Reddiyar, back to top">
       <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true">
         <path d="M10 10 30 30M30 10 10 30" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
         <g class="brand__rotors" fill="none" stroke-width="1.8">
@@ -79,11 +80,14 @@
       <span class="brand__name">Durgesh Reddiyar</span>
     </a>
     <nav class="nav__links" id="navlinks" aria-label="Primary">
-      <a href="projects.html">Projects</a>
-      <a href="research.html">Research</a>
-      <a href="publications.html">Publications</a>
-      <a href="experience.html">Experience</a>
-      <a href="contact.html" class="nav__cta">Contact</a>
+      <a href="#about">About</a>
+      <a href="#work">Projects</a>
+      <a href="#research">Research</a>
+      <a href="#journey">Journey</a>
+      <a href="#skills">Skills</a>
+      <a href="#publications">Papers</a>
+      <a href="#services">Services</a>
+      <a href="#contact" class="nav__cta">Contact</a>
     </nav>
     <div class="nav__tools">
       <button class="icon-btn theme-toggle" type="button" aria-label="Switch colour theme">
@@ -98,6 +102,7 @@
 
 <main id="main">
 
+<!-- ============================ HERO ============================ -->
 <section class="hero" id="top">
   <canvas class="hero__canvas" aria-hidden="true"></canvas>
   <div class="hero__coords mono" aria-hidden="true">N 18.52° · E 73.86° <span class="hero__xy">X 0000 · Y 0000</span></div>
@@ -108,14 +113,14 @@
       <p class="hero__line">I build systems that <span class="rotator-wrap"><span class="rotator" aria-live="polite">keep a drone flying when a rotor quietly fails.</span><span class="caret" aria-hidden="true"></span></span></p>
       <p class="hero__sub">I bring 5+ years of professional experience across industry and applied R&amp;D, including two years putting autonomous mobile robots to work inside live automotive plants for General Motors, Stellantis, Lear and Webasto. My research is safe and secure robot autonomy with reinforcement learning, tested on drones.</p>
       <div class="hero__ctas">
-        <a class="btn btn--solid" href="projects.html">See the work <svg><use href="#i-arrow"/></svg></a>
-        <a class="btn btn--ghost" href="contact.html">Get in touch</a>
+        <a class="btn btn--solid" href="#work">See the work <svg><use href="#i-arrow"/></svg></a>
+        <a class="btn btn--ghost" href="#contact">Get in touch</a>
         <a class="btn btn--link" href="assets/docs/Durgesh_Reddiyar_Research_CV.pdf" target="_blank" rel="noopener">CV <svg><use href="#i-down"/></svg></a>
       </div>
       <dl class="hero__facts">
         <div><dt>M.S. Robotics</dt><dd>Arizona State University · GPA 3.73</dd></div>
         <div><dt>5+ years</dt><dd>industry and applied R&amp;D, 2 in U.S. car plants</dd></div>
-        <div><dt>Open to</dt><dd>PhD positions · R&amp;D contracts · robotics roles</dd></div>
+        <div><dt>Open to</dt><dd>Robotics research &amp; RL roles · R&amp;D contracts · PhD positions</dd></div>
       </dl>
     </div>
 
@@ -234,6 +239,7 @@
   </div>
 </section>
 
+<!-- ============================ ABOUT ============================ -->
 <section class="section" id="about">
   <div class="wrap">
     <header class="sec-head" data-reveal>
@@ -268,9 +274,9 @@
           <p class="persona__lead">I’m looking for a PhD position in safe and secure robot autonomy.</p>
           <p>Start with the rotor-fault study and my field notes on what didn’t work. Both show how I run research: pre-registered, corrected for multiple comparisons, negative results included.</p>
           <ul class="persona__links">
-            <li><a href="research.html">Research direction &amp; flagship study</a></li>
-            <li><a href="research.html#notes">Field notes: what broke and why</a></li>
-            <li><a href="publications.html">Manuscripts &amp; reports</a></li>
+            <li><a href="#research">Research direction &amp; flagship study</a></li>
+            <li><a href="#notes">Field notes: what broke and why</a></li>
+            <li><a href="#publications">Manuscripts &amp; reports</a></li>
             <li><a href="assets/docs/Durgesh_Reddiyar_Research_CV.pdf" target="_blank" rel="noopener">Research CV (PDF)</a></li>
           </ul>
         </div>
@@ -278,9 +284,9 @@
           <p class="persona__lead">Robotics &amp; autonomy engineer with 5+ years of professional experience, two of them in U.S. automotive plants.</p>
           <p>I led U.S. AMR deployments in live automotive plants, built a wheel-slip safety system approved by the GM safety team, and cut robot telemetry latency from about 70 s to 1–2 s. I work in C++ and Python across ROS 2, PX4, perception and ML.</p>
           <ul class="persona__links">
-            <li><a href="experience.html">Experience, start to now</a></li>
-            <li><a href="experience.html#skills">Skills, each tied to a project</a></li>
-            <li><a href="projects.html">Projects &amp; case studies</a></li>
+            <li><a href="#journey">Experience, start to now</a></li>
+            <li><a href="#skills">Skills, each tied to a project</a></li>
+            <li><a href="#work">Projects &amp; case studies</a></li>
             <li><a href="assets/docs/Durgesh_Reddiyar_CV_Robotics.pdf" target="_blank" rel="noopener">Industry CV (PDF)</a></li>
           </ul>
         </div>
@@ -288,10 +294,10 @@
           <p class="persona__lead">I take hard robotics, vision and ML problems from idea to a tested system.</p>
           <p>You get working code with tests, documentation, a reproducible results package and a plain-language report of what works and what doesn’t. Remote worldwide, or on-site in Pune and across India.</p>
           <ul class="persona__links">
-            <li><a href="contact.html#services">Services &amp; how engagements work</a></li>
-            <li><a href="projects.html">Case studies</a></li>
+            <li><a href="#services">Services &amp; how engagements work</a></li>
+            <li><a href="#work">Case studies</a></li>
             <li><a href="assets/docs/Durgesh_Reddiyar_Consulting_Profile.pdf" target="_blank" rel="noopener">Consulting profile (PDF)</a></li>
-            <li><a href="contact.html">Start a conversation</a></li>
+            <li><a href="#contact">Start a conversation</a></li>
           </ul>
         </div>
       </aside>
@@ -305,29 +311,42 @@
       <li data-reveal><b><span class="count" data-to="70">70</span> s</b><span>of telemetry lag on factory robots, cut to 1–2 s</span></li>
       <li data-reveal><b class="count" data-to="6">6</b><span>manuscripts, papers &amp; technical reports</span></li>
     </ul>
+
+    <div class="clients" data-reveal>
+      <p class="clients__k mono">Deployed for</p>
+      <ul><li>General Motors</li><li>Stellantis</li><li>Lear</li><li>Webasto</li></ul>
+      <p class="clients__k mono">Client work for</p>
+      <ul><li>Korea Aerospace Research Institute<small>satellite imagery · 92% IoU</small></li><li>Docbyte, Belgium<small>handwritten forms · 98%</small></li><li>DRDO, India<small>embedded vision · 25 FPS</small></li></ul>
+    </div>
   </div>
 </section>
 
-<section class="section section--band" id="highlights">
+<!-- ============================ WORK ============================ -->
+<section class="section section--band" id="work">
   <div class="wrap">
     <header class="sec-head" data-reveal>
-      <p class="sec-label mono"><span>02</span> Selected work</p>
-      <h2 class="sec-title">Five projects, with the real footage.</h2>
-      <p class="sec-lead">A research study, two years in car plants, and three systems built end to end. Every project has its own case study: the challenge, what I built, and how it turned out.</p>
+      <p class="sec-label mono"><span>02</span> Projects</p>
+      <h2 class="sec-title">Selected projects.</h2>
+      <p class="sec-lead">Industry systems, client work, research and graduate projects. Open any card for the full case study: the challenge, what I built, and how it turned out.</p>
     </header>
-    <div class="cards cards--home">
-      <article class="card card--wide" data-reveal>
-        <a class="card__media card__media--video" href="research.html#rotor-faults" tabindex="-1" aria-hidden="true"><video class="lazy-video" muted loop playsinline preload="none" poster="https://dee6600.github.io/aero-safe-rl-site/media/isaac_wide_poster.jpg" src="https://dee6600.github.io/aero-safe-rl-site/media/isaac_wide.mp4" aria-label="Isaac Sim training: 64 drones flying at once, each with its own rotor fault"></video></a>
-        <div class="card__body">
-          <p class="card__meta mono">Independent research · 2025–2026</p>
-          <h3 class="card__title"><a class="card__link" href="research.html#rotor-faults">Keeping a drone flying through rotor faults</a></h3>
-          <p class="card__text">A mission-level RL policy trained on up to 32,768 simulated drones in Isaac Lab and judged in 9,054 pre-registered PX4 flights.</p>
-          <p class="card__result"><span class="mono">Outcome</span> 98% vs 29% missions finished at 20–35% thrust loss</p>
-          <a class="card__open" href="research.html#rotor-faults">Read more <svg><use href="#i-arrow"/></svg></a>
-        </div>
-      </article>
-      <article class="card" data-reveal>
-        <a class="card__media card__media--art" href="projects.html#case-wheelme" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 320 180" aria-hidden="true">
+
+    <div class="filters" role="toolbar" aria-label="Filter projects" data-reveal>
+      <button class="filter is-on" data-filter="all" aria-pressed="true">All <span class="filter__n"></span></button>
+      <button class="filter" data-filter="robotics" aria-pressed="false">Robotics <span class="filter__n"></span></button>
+      <button class="filter" data-filter="aerial" aria-pressed="false">Aerial <span class="filter__n"></span></button>
+      <button class="filter" data-filter="vision" aria-pressed="false">Perception &amp; vision <span class="filter__n"></span></button>
+      <button class="filter" data-filter="ml" aria-pressed="false">Machine learning <span class="filter__n"></span></button>
+      <button class="filter" data-filter="industry" aria-pressed="false">Industry &amp; clients <span class="filter__n"></span></button>
+      <button class="filter" data-filter="health" aria-pressed="false">Health &amp; sport <span class="filter__n"></span></button>
+      <button class="filter" data-filter="space" aria-pressed="false">Space <span class="filter__n"></span></button>
+    </div>
+
+    <div class="cards" id="cards">
+
+      <!-- Wheel.me -->
+      <article class="card card--wide" data-tags="robotics industry" data-reveal>
+        <div class="card__media">
+          <svg viewBox="0 0 320 180" aria-hidden="true">
             <g class="ln-m"><rect x="14" y="16" width="292" height="24" rx="2"/><rect x="14" y="140" width="292" height="24" rx="2"/></g>
             <g class="hits">
               <circle cx="40" cy="40" r="2.2" style="--d:0s"/><circle cx="76" cy="40" r="2.2" style="--d:.2s"/><circle cx="112" cy="40" r="2.2" style="--d:.4s"/><circle cx="196" cy="40" r="2.2" style="--d:.6s"/><circle cx="236" cy="40" r="2.2" style="--d:.8s"/><circle cx="276" cy="40" r="2.2" style="--d:1s"/>
@@ -344,87 +363,1127 @@
             </g>
             <text class="mono-s slip" x="150" y="132">wheel slip · detected</text>
             <text class="mono-s" x="18" y="176">odometry × LiDAR localization</text>
-          </svg></a>
+          </svg>
+        </div>
         <div class="card__body">
           <p class="card__meta mono">Wheel.me · Detroit, USA · 2023–2025</p>
-          <h3 class="card__title"><a class="card__link" href="projects.html#case-wheelme">Robots in live car plants</a></h3>
-          <p class="card__text">Led U.S. AMR deployments for General Motors, Stellantis, Lear and Webasto, then built the safety and telemetry systems they needed.</p>
-          <p class="card__result"><span class="mono">Outcome</span> GM safety-team approval · telemetry 70 s → 1–2 s</p>
-          <a class="card__open" href="projects.html#case-wheelme">Read more <svg><use href="#i-arrow"/></svg></a>
+          <h3 class="card__title">Safety &amp; telemetry for autonomous mobile robots</h3>
+          <p class="card__text">Led U.S. AMR deployments in live automotive plants, then built the wheel-slip safety system and the fleet telemetry tools the robots needed.</p>
+          <p class="card__result"><span class="mono">Outcome</span> Approved by the General Motors safety team · telemetry 70 s → 1–2 s</p>
+          <ul class="tags"><li>C++</li><li>Python</li><li>ROS</li><li>LiDAR</li><li>CAN</li><li>MQTT</li><li>AWS Greengrass</li></ul>
+          <button class="card__open" type="button" data-case="case-wheelme">Read case study <svg><use href="#i-arrow"/></svg></button>
         </div>
+        <template id="case-wheelme">
+          <p class="kicker mono">Wheel.me · Robotics Deployment Engineer → Robotics Engineer · Jan 2023 – Mar 2025</p>
+          <h3>Safety &amp; telemetry for autonomous mobile robots in automotive plants</h3>
+          <div class="case__grid">
+            <section><h4 class="mono">Challenge</h4><p>Autonomous mobile robots moving material inside working automotive plants, next to people. Lab-ready robots met real floors and real traffic: a 2D LiDAR that could miss an overhanging structure while reversing, edge cases nobody had specified, firmware versions reported wrong, and telemetry that arrived up to about 70 seconds late.</p></section>
+            <section><h4 class="mono">Approach</h4><ul>
+              <li>Led U.S. deployment operations as lead engineer for clients including Lear, Webasto, GM and Stellantis: planned pilot and commercial deployments and their integration with plant infrastructure, and helped build a U.S. team of about 20.</li>
+              <li>Documented the edge cases and failure modes that shaped navigation and deployment, and designed mission-level behaviour (mission planning, charging, navigation constraints, safety policies, human–robot interaction) specified in formal logic.</li>
+              <li>Built a wheel-slip safety framework that compares LiDAR localization with wheel odometry and stops the motors when they disagree, and led its edge-case verification.</li>
+              <li>Built two tools on a CAN–ROS–MQTT design: a CAN-bus firmware reporting tool robust to asynchronous subsystem start-up, and reusable telemetry middleware.</li>
+              <li>Supported AWS Greengrass fleet management and health monitoring across cloud and on-premise sites; contributed to autonomy-stack architecture in C++ and Python.</li>
+            </ul></section>
+            <section><h4 class="mono">Outcome</h4><ul>
+              <li>Wheel-slip framework approved by the <strong>General Motors safety team</strong>.</li>
+              <li>Many pilots converted to <strong>commercial orders</strong> and grew to more missions; the Stellantis pilot is one.</li>
+              <li>End-to-end telemetry latency from up to about 70 seconds to <strong>1–2 seconds</strong>; firmware version mismatches fixed. Robot debugging and updates got much faster.</li>
+              <li>Field failure modes turned into navigation, perception and reliability improvements.</li>
+            </ul></section>
+            <section><h4 class="mono">Why it matters</h4><p>I’ve taken a perception and fusion feature from prototype to a customer safety sign-off, on robots working next to people in production. This field work is also where my interest in failure-aware autonomy comes from.</p></section>
+          </div>
+          <div class="case__foot"><ul class="tags"><li>C++</li><li>Python</li><li>ROS</li><li>LiDAR localization</li><li>sensor fusion</li><li>CAN</li><li>MQTT</li><li>AWS Greengrass</li><li>formal specification</li></ul>
+          <p class="case__links"><a href="https://wheel.me" target="_blank" rel="noopener">wheel.me <svg><use href="#i-ext"/></svg></a></p></div>
+        </template>
       </article>
-      <article class="card" data-reveal>
-        <a class="card__media card__media--video" href="projects.html#case-traffic" tabindex="-1" aria-hidden="true"><video class="lazy-video" muted loop playsinline preload="none" poster="assets/media/drone-traffic.jpg" src="assets/media/drone-traffic.mp4" aria-label="Top-down drone video of a Pune intersection with tracked vehicles"></video></a>
-        <div class="card__body">
-          <p class="card__meta mono">FlytBase hackathon · 2026</p>
-          <h3 class="card__title"><a class="card__link" href="projects.html#case-traffic">Drone traffic intelligence</a></h3>
-          <p class="card__text">Two raw 4K drone clips turned into GPS-placed trajectories, speeds and turning movements.</p>
-          <p class="card__result"><span class="mono">Outcome</span> 35,000+ tracks · 6.1 m median error</p>
-          <a class="card__open" href="projects.html#case-traffic">Read more <svg><use href="#i-arrow"/></svg></a>
-        </div>
-      </article>
-      <article class="card" data-reveal>
-        <a class="card__media card__media--photo" href="projects.html#case-gait" tabindex="-1" aria-hidden="true"><img src="assets/media/gait-report-top.webp" alt="Top of a running form report" loading="lazy" decoding="async" width="1270" height="714"></a>
-        <div class="card__body">
-          <p class="card__meta mono">Natural Running Workshop · Oct 2026</p>
-          <h3 class="card__title"><a class="card__link" href="projects.html#case-gait">A gait lab in a field</a></h3>
-          <p class="card__text">An offline multi-phone system, built in a week, that gave each of 120 runners a printed gait report.</p>
-          <p class="card__result"><span class="mono">Outcome</span> 120 runners in two days · about 3 min each</p>
-          <a class="card__open" href="projects.html#case-gait">Read more <svg><use href="#i-arrow"/></svg></a>
-        </div>
-      </article>
-      <article class="card" data-reveal>
-        <a class="card__media card__media--video" href="research.html#hand-adapter" tabindex="-1" aria-hidden="true"><video class="lazy-video" muted loop playsinline preload="none" poster="assets/media/hand-tracking.jpg" src="assets/media/hand-tracking.mp4" aria-label="Head-mounted work video with tracked hand detections"></video></a>
-        <div class="card__body">
-          <p class="card__meta mono">Manuscript · 2026</p>
-          <h3 class="card__title"><a class="card__link" href="research.html#hand-adapter">Cleaning up hand detection</a></h3>
-          <p class="card__text">A post-processing layer that fixes a hand detector’s mistakes without retraining it, and tags every decision.</p>
-          <p class="card__result"><span class="mono">Outcome</span> 76–78% of short gaps refilled · under 1.2% false fills</p>
-          <a class="card__open" href="research.html#hand-adapter">Read more <svg><use href="#i-arrow"/></svg></a>
-        </div>
-      </article>
-    </div>
 
-    <div class="clients" data-reveal>
-      <p class="clients__k mono">Deployed for</p>
-      <ul><li>General Motors</li><li>Stellantis</li><li>Lear</li><li>Webasto</li></ul>
-      <p class="clients__k mono">Client work for</p>
-      <ul><li>Korea Aerospace Research Institute<small>satellite imagery · 92% IoU</small></li><li>Docbyte, Belgium<small>handwritten forms · 98%</small></li><li>DRDO, India<small>embedded vision · 25 FPS</small></li></ul>
-    </div>
+      <!-- Drone traffic -->
+      <article class="card card--wide" data-tags="vision aerial ml" data-reveal>
+        <div class="card__media card__media--video">
+          <video class="lazy-video" muted loop playsinline preload="none" poster="assets/media/drone-traffic.jpg" src="assets/media/drone-traffic.mp4" aria-label="Top-down drone video of a Pune intersection with tracked vehicles"></video>
+        </div>
+        <div class="card__body">
+          <p class="card__meta mono">FlytBase Visual Intelligence Hackathon · 2026</p>
+          <h3 class="card__title">Drone traffic intelligence from 4K aerial video</h3>
+          <p class="card__text">Two raw drone clips of a Pune intersection turned into GPS-accurate vehicle trajectories, speeds, queues and turning movements on the real road network.</p>
+          <p class="card__result"><span class="mono">Outcome</span> 35,000+ tracks · 818,000 detections · 6.1 m median error</p>
+          <ul class="tags"><li>YOLO</li><li>ByteTrack</li><li>georeferencing</li><li>OpenStreetMap</li><li>Python</li></ul>
+          <button class="card__open" type="button" data-case="case-traffic">Read case study <svg><use href="#i-arrow"/></svg></button>
+        </div>
+        <template id="case-traffic">
+          <p class="kicker mono">FlytBase Visual Intelligence Hackathon · 2026</p>
+          <h3>Drone traffic intelligence from 4K aerial video</h3>
+          <figure class="case__fig"><img src="assets/media/speed-map.webp" alt="Speed hotspot map over the intersection" loading="lazy" width="1000" height="592"><figcaption class="mono">Speed hotspots on the intersection</figcaption></figure>
+          <div class="case__gallery"><figure class="case__fig is-wide"><video muted loop playsinline preload="none" poster="assets/media/drone-oblique.jpg" src="assets/media/drone-oblique.mp4" aria-label="Oblique drone view with tracked vehicles"></video><figcaption class="mono">Live multi-object tracking on the wide oblique view</figcaption></figure><figure class="case__fig"><img src="assets/media/traffic-desire-lines.webp" alt="Desire lines map" loading="lazy" decoding="async" width="1200" height="1020"><figcaption class="mono">Desire lines: mean paths vehicles actually drove (solid) vs straight-line assumptions (dashed)</figcaption></figure><figure class="case__fig"><img src="assets/media/traffic-kinematics.webp" alt="Vehicles labelled with their speeds" loading="lazy" decoding="async" width="960" height="540"><figcaption class="mono">Per-vehicle speed in km/h, scaled from real car dimensions</figcaption></figure></div><p class="case__credit">Footage: FlytBase hackathon data. Detection, tracking, analytics and every overlay: my work.</p>
+          <div class="case__grid">
+            <section><h4 class="mono">Challenge</h4><p>Turn two raw drone clips of a busy Pune intersection, one top-down and one oblique, into numbers a traffic planner can use: where vehicles are on the map, how fast they move, where queues build and which way they turn.</p></section>
+            <section><h4 class="mono">Approach</h4><ul>
+              <li>YOLO detection and ByteTrack multi-object tracking on 4K video, including far-field detection.</li>
+              <li>Georeferenced every detection from the drone’s gimbal telemetry.</li>
+              <li>Matched trajectories to OpenStreetMap roads for speed, queue, turning-movement and origin–destination analytics, with an interactive dashboard.</li>
+            </ul></section>
+            <section><h4 class="mono">Outcome</h4><ul>
+              <li><strong>35,000+</strong> tracks and <strong>818,000</strong> detections.</li>
+              <li>Placed on real map coordinates at <strong>6.1 m median error</strong>.</li>
+              <li>Network-level traffic reasoning snapped onto the actual road network.</li>
+            </ul></section>
+          </div>
+          <div class="case__foot"><ul class="tags"><li>YOLO</li><li>ByteTrack</li><li>OpenCV</li><li>georeferencing</li><li>OpenStreetMap</li><li>Python</li></ul>
+          <p class="case__links"><a href="https://github.com/dee6600/flytbase-traffic-intelligence" target="_blank" rel="noopener">Code on GitHub <svg><use href="#i-ext"/></svg></a></p></div>
+        </template>
+      </article>
 
-    <nav class="explore" aria-label="Explore the site" data-reveal>
-      <a href="projects.html"><span class="mono">Projects</span><b>14 case studies</b><small>Industry, client, research and graduate work, filterable by field.</small></a>
-      <a href="research.html"><span class="mono">Research</span><b>Safe and secure autonomy</b><small>The rotor-fault study, the hand adapter, and field notes on what broke.</small></a>
-      <a href="publications.html"><span class="mono">Publications</span><b>6 papers and reports</b><small>Manuscripts, a journal article and technical reports, with citations.</small></a>
-      <a href="experience.html"><span class="mono">Experience</span><b>From 2014 to now</b><small>Every role with its challenge and outcome, and skills tied to projects.</small></a>
-    </nav>
+      <!-- Gait -->
+      <article class="card" data-tags="vision health" data-reveal>
+        <div class="card__media card__media--photo"><img src="assets/media/gait-report-top.webp" alt="Top of a running form report: cadence, ground contact, foot strike, vertical bounce" loading="lazy" decoding="async" width="1270" height="714"></div>
+        <div class="card__body">
+          <p class="card__meta mono">Natural Running Workshop, Shegaon · Oct 2026</p>
+          <h3 class="card__title">Markerless running-gait analysis</h3>
+          <p class="card__text">An offline multi-phone system, built in a week with physiotherapists, that gave each runner a printed gait report.</p>
+          <p class="card__result"><span class="mono">Outcome</span> 120 runners in two days · about 3 min per runner</p>
+          <ul class="tags"><li>Swift</li><li>FastAPI</li><li>RTMPose</li><li>SQLite</li></ul>
+          <button class="card__open" type="button" data-case="case-gait">Read case study <svg><use href="#i-arrow"/></svg></button>
+        </div>
+        <template id="case-gait">
+          <p class="kicker mono">Natural Running Workshop, Shegaon · 30–31 Oct 2026 · built with physiotherapists</p>
+          <h3>Markerless running-gait analysis for 120 runners</h3>
+          <figure class="case__fig"><img src="assets/media/gait-report-top.webp" alt="Top of a running form report" loading="lazy" decoding="async" width="1270" height="714"><figcaption class="mono">From my own test run on 10 October 2026. Workshop participants’ reports stay private.</figcaption></figure>
+          <div class="case__grid">
+            <section><h4 class="mono">Challenge</h4><p>An outdoor running workshop with 120 runners, in the heat, with no motion-capture lab. Each runner needed a gait assessment they could take home, fast enough to keep the queue moving, from a system that ran fully offline. I had one week to build it.</p></section>
+            <section><h4 class="mono">Approach</h4><ul>
+              <li>Two iPhones film each run at 240 fps (1080p), side and front or back. A Swift app starts and syncs the takes from a laptop hub (FastAPI).</li>
+              <li>A SQLite job queue with parallel workers processes earlier runs while new runners are filmed.</li>
+              <li>RTMPose-m keypoints (Halpe-26 skeleton, with heel and toe points) on the tracked runner’s crop, plus foot-strike and toe-off detection, give cadence, ground-contact time, overstride, knee angles, pelvic drop and arm swing. ONNX Runtime with CoreML runs it on the Mac GPU in batches of 16, about 2 ms per frame.</li>
+              <li>Choosing the model: MediaPipe was the planned first backend, but its latest release aborted on Apple-silicon Macs, and it dropped a leg or lost the runner in back views. On real running clips RTMPose kept heel and toe on the shoes through every pass, even on a blurred camera.</li>
+              <li>Each runner gets a printed report, a QR code for a phone copy, and an email.</li>
+            </ul></section>
+            <section><h4 class="mono">Outcome</h4><ul>
+              <li><strong>120 runners</strong> processed over the two-day workshop.</li>
+              <li>About <strong>3 minutes per runner</strong> on average, fully offline, with capacity well above 120.</li>
+            </ul></section>
+            <section><h4 class="mono">Why it matters</h4><p>The whole product, end to end: capture hardware, app, job queue, computer vision, metrics, and a report a runner with no technical background can read. Built with physiotherapists and around their questions.</p></section>
+            <section><h4 class="mono">Next</h4><p>A comparison study against a D-Wall gait analysis system, with results intended for publication.</p></section>
+          </div>
+          <div class="case__gallery"><figure class="case__fig"><img src="assets/media/gait-report-p1.webp" alt="Running form report, page 1" loading="lazy" decoding="async" width="1270" height="1736"><figcaption class="mono">Report page 1: headline numbers and key moments</figcaption></figure><figure class="case__fig"><img src="assets/media/gait-report-p2.webp" alt="Running form report, page 2" loading="lazy" decoding="async" width="1270" height="1730"><figcaption class="mono">Report page 2: what to work on, drills, how it was measured</figcaption></figure></div>
+          <div class="case__foot"><ul class="tags"><li>Swift</li><li>FastAPI</li><li>SQLite</li><li>RTMPose</li><li>ONNX Runtime · CoreML</li><li>multi-camera capture</li><li>signal processing</li></ul>
+          <p class="case__links"><span class="muted">Code available on request</span></p></div>
+        </template>
+      </article>
+
+      <!-- Clinical study -->
+      <article class="card" data-tags="health vision industry" data-reveal>
+        <div class="card__media">
+          <svg viewBox="0 0 320 180" aria-hidden="true">
+            <g class="vr">
+              <rect class="ln" x="18" y="20" width="58" height="30" rx="10"/>
+              <circle class="ln-b" cx="36" cy="35" r="7"/><circle class="ln-b" cx="58" cy="35" r="7"/>
+              <path class="ln" d="M18 30 h-6 M76 30 h6"/>
+            </g>
+            <g class="dwall"><rect class="ln" x="286" y="24" width="16" height="132" rx="2"/><path class="ln-m" d="M290 40h8M290 60h8M290 80h8M290 100h8M290 120h8M290 140h8"/></g>
+            <g class="feet">
+              <g style="--i:0"><ellipse cx="40" cy="112" rx="10" ry="5"/><circle cx="53" cy="111" r="2.6"/></g>
+              <g style="--i:1"><ellipse cx="80" cy="132" rx="10" ry="5"/><circle cx="93" cy="131" r="2.6"/></g>
+              <g style="--i:2"><ellipse cx="120" cy="112" rx="10" ry="5"/><circle cx="133" cy="111" r="2.6"/></g>
+              <g style="--i:3"><ellipse cx="160" cy="132" rx="10" ry="5"/><circle cx="173" cy="131" r="2.6"/></g>
+              <g style="--i:4"><ellipse cx="200" cy="112" rx="10" ry="5"/><circle cx="213" cy="111" r="2.6"/></g>
+              <g style="--i:5"><ellipse cx="240" cy="132" rx="10" ry="5"/><circle cx="253" cy="131" r="2.6"/></g>
+            </g>
+            <text class="mono-s" x="92" y="40">VR vs D-Wall</text>
+            <text class="mono-s" x="18" y="174">VR modules · video gait analysis · calibration</text>
+          </svg>
+        </div>
+        <div class="card__body">
+          <p class="card__meta mono">Dr. D. Y. Patil College of Physiotherapy · 2026 – present</p>
+          <h3 class="card__title">Software for a clinical rehabilitation study</h3>
+          <p class="card__text">VR exercise modules, video-based gait analysis and system integration for a study in geriatric patients.</p>
+          <p class="card__result"><span class="mono">Role</span> Research Software Engineer</p>
+          <ul class="tags"><li>VR</li><li>gait analysis</li><li>calibration</li></ul>
+          <button class="card__open" type="button" data-case="case-clinical">Read case study <svg><use href="#i-arrow"/></svg></button>
+        </div>
+        <template id="case-clinical">
+          <p class="kicker mono">Dr. D. Y. Patil College of Physiotherapy, Pune · Research Software Engineer · Aug 2026 – present</p>
+          <h3>Software for a clinical study: VR vs. D-Wall gait rehabilitation</h3>
+          <div class="case__grid">
+            <section><h4 class="mono">Context</h4><p>The study: “Virtual Reality vs. D-Wall Integrated Gait Assessment and Rehabilitation Model for Musculoskeletal Problems in Geriatric Patients.”</p></section>
+            <section><h4 class="mono">What I build</h4><ul>
+              <li>VR exercise modules for rehabilitation sessions.</li>
+              <li>Video-based gait analysis.</li>
+              <li>System integration and calibration across the study setup.</li>
+            </ul></section>
+            <section><h4 class="mono">Status</h4><p>Ongoing. It connects to my markerless running-gait work, which is also heading for a comparison against a D-Wall system.</p></section>
+          </div>
+          <div class="case__foot"><ul class="tags"><li>VR</li><li>pose estimation</li><li>gait analysis</li><li>calibration</li><li>clinical research software</li></ul>
+          <p class="case__links"><a href="https://physiotherapy.dpu.edu.in" target="_blank" rel="noopener">College website <svg><use href="#i-ext"/></svg></a></p></div>
+        </template>
+      </article>
+
+      <!-- DWA -->
+      <article class="card" data-tags="robotics" data-reveal>
+        <div class="card__media card__media--photo"><img src="https://i.ytimg.com/vi/EFQdvRkKTbI/maxresdefault.jpg" alt="TurtleBot3 navigating with the DWA planner in Gazebo" loading="lazy" decoding="async" width="1280" height="720"></div>
+        <div class="card__body">
+          <p class="card__meta mono">ROS 2 · Gazebo · 2025</p>
+          <h3 class="card__title">DWA local planner for ROS 2</h3>
+          <p class="card__text">A Dynamic Window Approach planner for TurtleBot3 with LiDAR collision checking and RViz visualisation.</p>
+          <p class="card__result"><span class="mono">Outcome</span> About 10 ms per planning cycle at 10 Hz</p>
+          <ul class="tags"><li>ROS 2</li><li>Gazebo</li><li>LiDAR</li><li>RViz</li></ul>
+          <button class="card__open" type="button" data-case="case-dwa">Read case study <svg><use href="#i-arrow"/></svg></button>
+        </div>
+        <template id="case-dwa">
+          <p class="kicker mono">Independent · 2025</p>
+          <h3>Dynamic Window Approach local planner for ROS 2</h3>
+          <div class="case__gallery"><figure class="case__fig"><button type="button" class="yt" data-yt="EFQdvRkKTbI" aria-label="Play video: TurtleBot3 DWA navigation"><img src="https://i.ytimg.com/vi/EFQdvRkKTbI/maxresdefault.jpg" alt="" loading="lazy" width="1280" height="720"></button><figcaption class="mono">TurtleBot3 in Gazebo with the planner · plays from YouTube</figcaption></figure><figure class="case__fig"><button type="button" class="yt" data-yt="Ewr2yz8dGMg" aria-label="Play video: TurtleBot3 DWA with reverse recovery"><img src="https://i.ytimg.com/vi/Ewr2yz8dGMg/maxresdefault.jpg" alt="" loading="lazy" width="1280" height="720"></button><figcaption class="mono">With a reverse recovery behaviour · plays from YouTube</figcaption></figure></div>
+          <div class="case__grid">
+            <section><h4 class="mono">Challenge</h4><p>Generate collision-free, efficient local trajectories for a mobile robot in real time, from raw LiDAR, inside the ROS 2 navigation loop.</p></section>
+            <section><h4 class="mono">Approach</h4><ul>
+              <li>Velocity sampling inside the dynamic window, unicycle trajectory rollout and cost scoring.</li>
+              <li>LiDAR-based collision checking against each rolled-out trajectory.</li>
+              <li>RViz visualisation of candidate and chosen trajectories; tested on TurtleBot3 in Gazebo.</li><li>A reverse recovery behaviour for when the robot gets boxed in.</li>
+            </ul></section>
+            <section><h4 class="mono">Outcome</h4><p>About <strong>10 ms per cycle</strong>, running at 10 Hz.</p></section>
+          </div>
+          <div class="case__foot"><ul class="tags"><li>ROS 2</li><li>C++ / Python</li><li>Gazebo</li><li>TurtleBot3</li><li>RViz</li></ul>
+          <p class="case__links"><a href="https://github.com/dee6600/dwa_local_planner" target="_blank" rel="noopener">Code on GitHub <svg><use href="#i-ext"/></svg></a></p></div>
+        </template>
+      </article>
+
+      <!-- IK -->
+      <article class="card" data-tags="robotics ml" data-reveal>
+        <div class="card__media">
+          <svg viewBox="0 0 320 180" aria-hidden="true">
+            <g class="targets"><g class="tgt tgt--a"><circle cx="145" cy="48" r="7"/><path d="M135 48h20M145 38v20"/></g><g class="tgt tgt--b"><circle cx="222" cy="125" r="7"/><path d="M212 125h20M222 115v20"/></g></g>
+            <rect class="fl-i" x="104" y="160" width="32" height="8" rx="2"/>
+            <g class="arm j1"><line x1="120" y1="160" x2="120" y2="110"/><circle class="jt" cx="120" cy="160" r="5"/>
+              <g class="j2"><line x1="120" y1="110" x2="120" y2="65"/><circle class="jt" cx="120" cy="110" r="4.5"/>
+                <g class="j3"><line x1="120" y1="65" x2="120" y2="30"/><circle class="jt" cx="120" cy="65" r="4"/><circle class="ee" cx="120" cy="30" r="3.5"/></g>
+              </g>
+            </g>
+            <text class="mono-s" x="306" y="22" text-anchor="end">RRR · RPP arms</text>
+            <text class="mono-s" x="306" y="174" text-anchor="end">median error ÷ 43</text>
+          </svg>
+        </div>
+        <div class="card__body">
+          <p class="card__meta mono">Arizona State University · 2021 · report</p>
+          <h3 class="card__title">Neural inverse kinematics, done honestly</h3>
+          <p class="card__text">Found that a “74% accurate” model hid huge misses, traced it to the labels and fixed it.</p>
+          <p class="card__result"><span class="mono">Outcome</span> 43× better median, 200× on hardest targets, 3.5× faster solver</p>
+          <ul class="tags"><li>Keras</li><li>Robotics Toolbox</li><li>MATLAB</li></ul>
+          <button class="card__open" type="button" data-case="case-ik">Read case study <svg><use href="#i-arrow"/></svg></button>
+        </div>
+        <template id="case-ik">
+          <p class="kicker mono">ASU · MAE 547 Modeling and Control of Robots · 2021, extended as a technical report</p>
+          <h3>Learning inverse kinematics by imitating a numerical solver</h3>
+          <figure class="case__fig"><img src="assets/media/ik-ablation.webp" alt="Position error for each label setting, and error as training data grows" loading="lazy" decoding="async" width="1331" height="458"><figcaption class="mono">Same inputs, different labels: a consistent elbow branch and (cos, sin) outputs remove the large errors</figcaption></figure>
+          <div class="case__grid">
+            <section><h4 class="mono">Challenge</h4><p>Train a neural network to solve inverse kinematics for RRR and RPP arms by imitating a numerical solver, at constant inference time. The headline metric said the model was 74% accurate.</p></section>
+            <section><h4 class="mono">What I found</h4><p>Keras’s default accuracy hid misses larger than half the arm’s reach. I traced the cause to inconsistent labels from the solver.</p></section>
+            <section><h4 class="mono">Fix &amp; outcome</h4><ul>
+              <li>Exact labels and sine–cosine outputs.</li>
+              <li><strong>43×</strong> more accurate at the median and <strong>200×</strong> on the hardest targets.</li>
+              <li>A <strong>3.5× faster</strong> solver when the network is used as a warm start.</li>
+            </ul></section>
+            <section><h4 class="mono">What I took from it</h4><p>Always look at the error distribution, not just the default metric.</p></section>
+          </div>
+          <div class="case__gallery"><figure class="case__fig is-wide"><img src="assets/media/ik-dataset.webp" alt="Problems in the training data" loading="lazy" decoding="async" width="1115" height="482"><figcaption class="mono">Problems in the RRR training data: unreachable targets, flipping elbows, wrapped joint labels</figcaption></figure><figure class="case__fig"><img src="assets/media/ik-error.webp" alt="Error CDF and median error of the original network" loading="lazy" decoding="async" width="1000" height="388"><figcaption class="mono">The original network’s error: CDF, and median error by target geometry</figcaption></figure><figure class="case__fig"><img src="assets/media/ik-rpp.webp" alt="RPP arm error plots" loading="lazy" decoding="async" width="1163" height="422"><figcaption class="mono">RPP arm: error along x-sweeps, and base angles covered by training</figcaption></figure></div>
+          <div class="case__foot"><ul class="tags"><li>Python</li><li>Keras</li><li>Robotics Toolbox</li><li>MATLAB</li><li>LaTeX</li></ul>
+          <p class="case__links"><a href="https://drive.google.com/file/d/1xrg8bhQD8XQW4WfhedGOxwpQOjtixbgj/view?usp=sharing" target="_blank" rel="noopener">Report (PDF) <svg><use href="#i-ext"/></svg></a><a href="https://github.com/dee6600/NN-Ikine" target="_blank" rel="noopener">Code on GitHub <svg><use href="#i-ext"/></svg></a></p></div>
+        </template>
+      </article>
+
+      <!-- ExoCam -->
+      <article class="card" data-tags="aerial robotics" data-reveal>
+        <div class="card__media card__media--video"><video class="lazy-video" muted loop playsinline preload="none" poster="assets/media/cps-gazebo.jpg" src="assets/media/cps-gazebo.mp4" aria-label="Gazebo simulation of a drone taking off from a landing pad"></video></div>
+        <div class="card__body">
+          <p class="card__meta mono">ASU Drone Studio · NASA-affiliated CPS Challenge · 2022</p>
+          <h3 class="card__title">Lunar Lander ExoCam Earth analog</h3>
+          <p class="card__text">A quadrotor that throws a camera probe outside a perimeter so its own landing can be imaged.</p>
+          <p class="card__result"><span class="mono">Phase 2</span> Probe delivered onto a moving platform found by the onboard camera</p>
+          <ul class="tags"><li>PX4</li><li>OptiTrack</li><li>EKF</li><li>vision</li></ul>
+          <button class="card__open" type="button" data-case="case-exocam">Read case study <svg><use href="#i-arrow"/></svg></button>
+        </div>
+        <template id="case-exocam">
+          <p class="kicker mono">ASU Drone Studio · CPS Challenge (NASA-affiliated) · 2022</p>
+          <h3>Lunar Lander ExoCam Earth analog</h3>
+          <figure class="case__fig"><video muted loop playsinline preload="none" poster="assets/media/cps-gazebo.jpg" src="assets/media/cps-gazebo.mp4" aria-label="Gazebo simulation of the CPS Challenge mission"></video><figcaption class="mono">Gazebo simulation for the CPS Challenge (PX4, ROS) · 2× speed</figcaption></figure>
+          <div class="case__grid">
+            <section><h4 class="mono">Challenge</h4><p>An Earth analog of a lunar-lander task: a vehicle deploys its own external camera so its landing can be observed from outside.</p></section>
+            <section><h4 class="mono">Approach</h4><ul>
+              <li>PX4 quadrotor stabilised with OptiTrack motion capture and an EKF.</li>
+              <li>The drone throws a sensor probe outside a perimeter, then lands so the probe can image the landing.</li>
+            </ul></section>
+            <section><h4 class="mono">Outcome</h4><p>In phase 2 the drone delivered the probe onto a <strong>moving platform</strong> detected by its onboard camera.</p></section>
+          </div>
+          <div class="case__foot"><ul class="tags"><li>PX4</li><li>OptiTrack</li><li>EKF</li><li>onboard vision</li><li>flight testing</li></ul>
+          <p class="case__links"><a href="https://engineering.asu.edu/drone/" target="_blank" rel="noopener">ASU Drone Studio <svg><use href="#i-ext"/></svg></a></p></div>
+        </template>
+      </article>
+
+      <!-- Prop failure -->
+      <article class="card" data-tags="aerial ml" data-reveal>
+        <div class="card__media card__media--photo"><img src="assets/media/propfail-pybullet.webp" alt="Quadrotor in the PyBullet simulator" loading="lazy" decoding="async" width="1350" height="880"></div>
+        <div class="card__body">
+          <p class="card__meta mono">ASU · EEE 598 Reinforcement Learning · 2022</p>
+          <h3 class="card__title">Mid-flight propeller failure with RL</h3>
+          <p class="card__text">An RNN fault detector switches between three PPO controllers as propellers fail. Where my fault-tolerant flight research started.</p>
+          <p class="card__result"><span class="mono">Outcome</span> 4 → 3 → 2 working propellers, compared PPO vs A2C</p>
+          <ul class="tags"><li>PyBullet</li><li>PPO</li><li>A2C</li><li>RNN</li></ul>
+          <button class="card__open" type="button" data-case="case-propfail">Read case study <svg><use href="#i-arrow"/></svg></button>
+        </div>
+        <template id="case-propfail">
+          <p class="kicker mono">ASU · EEE 598 Reinforcement Learning · 2022 · team of four</p>
+          <h3>Control of a mid-flight propeller-deficient multirotor using RL</h3>
+          <figure class="case__fig"><img src="assets/media/propfail-pybullet.webp" alt="Quadrotor in the PyBullet simulator" loading="lazy" decoding="async" width="1350" height="880"><figcaption class="mono">The PyBullet simulator (gym-pybullet-drones) we trained in</figcaption></figure>
+          <div class="case__grid">
+            <section><h4 class="mono">Challenge</h4><p>Keep a quadrotor tracking waypoints when it loses one, then two propellers mid-flight.</p></section>
+            <section><h4 class="mono">Approach</h4><ul>
+              <li>Reproduced a fault-tolerant quadrotor study in PyBullet (gym-pybullet-drones).</li>
+              <li>An RNN fault detector switches mid-flight between three PPO controllers for 4, 3 and 2 working propellers, at a 240 Hz control rate.</li>
+              <li>Compared PPO with A2C.</li>
+            </ul></section>
+            <section><h4 class="mono">What came of it</h4><p>This project started my current research on fault-tolerant flight, now at the scale of 9,054 PX4 flights.</p></section>
+          </div>
+          <div class="case__gallery"><figure class="case__fig"><img src="assets/media/propfail-control-loop.webp" alt="Flowchart of the controller switching" loading="lazy" decoding="async" width="458" height="762"><figcaption class="mono">Control flow: fault detectors hand over from the 4- to the 3- and 2-propeller agents</figcaption></figure><figure class="case__fig"><img src="assets/media/propfail-two-props.webp" alt="Flight state plots with two failed propellers" loading="lazy" decoding="async" width="696" height="428"><figcaption class="mono">Flight states with two propellers failed</figcaption></figure></div><p class="case__credit">Figures from our team report.</p>
+          <div class="case__foot"><ul class="tags"><li>Python</li><li>PyBullet</li><li>Stable-Baselines3</li><li>PPO</li><li>A2C</li><li>RNN</li></ul>
+          <p class="case__links"><a href="https://drive.google.com/open?id=1LXC3T3C1n7q3QEFOCOteYquOJaPquCKc&amp;usp=drive_fs" target="_blank" rel="noopener">Report (PDF) <svg><use href="#i-ext"/></svg></a></p></div>
+        </template>
+      </article>
+
+      <!-- Visual nav -->
+      <article class="card" data-tags="aerial ml vision" data-reveal>
+        <div class="card__media card__media--photo"><img src="assets/media/visnav-airsim.webp" alt="Indoor AirSim environment rendered in Unreal Engine" loading="lazy" decoding="async" width="759" height="400"></div>
+        <div class="card__body">
+          <p class="card__meta mono">ASU · CSE 591 Perception in Robotics · 2022</p>
+          <h3 class="card__title">3D visual navigation with hierarchical RL</h3>
+          <p class="card__text">A Gym environment on AirSim with a PX4 quadrotor and a PPO policy that flies from camera input.</p>
+          <p class="card__result"><span class="mono">Outcome</span> Approach policy from RGB, depth &amp; goal-masked segmentation</p>
+          <ul class="tags"><li>AirSim</li><li>PX4</li><li>PPO</li><li>ResNet-18</li></ul>
+          <button class="card__open" type="button" data-case="case-visnav">Read case study <svg><use href="#i-arrow"/></svg></button>
+        </div>
+        <template id="case-visnav">
+          <p class="kicker mono">ASU · CSE 591 Perception in Robotics · 2022 · team of five</p>
+          <h3>3D visual navigation with hierarchical reinforcement learning</h3>
+          <figure class="case__fig"><img src="assets/media/visnav-airsim.webp" alt="Indoor AirSim environment" loading="lazy" decoding="async" width="759" height="400"><figcaption class="mono">The AirSim (Unreal Engine) indoor environment</figcaption></figure>
+          <div class="case__grid">
+            <section><h4 class="mono">Challenge</h4><p>Teach a drone to approach goals in a 3D world from what its camera sees.</p></section>
+            <section><h4 class="mono">Approach</h4><ul>
+              <li>Built a Gym environment on AirSim (Unreal Engine) with a PX4 quadrotor.</li>
+              <li>Trained the low-level approach policy with PPO (Stable-Baselines3) from RGB (frozen ResNet-18 embedding), depth and goal-masked segmentation, with depth-based reward shaping.</li>
+              <li>Surveyed semantic scene graphs for the high-level policy.</li>
+            </ul></section>
+          </div>
+          <figure class="case__fig"><img src="assets/media/visnav-policy.webp" alt="Policy network diagram" loading="lazy" decoding="async" width="1140" height="636"><figcaption class="mono">Policy network: pretrained features from RGB, the goal-masked semantic map and depth feed a PPO actor-critic</figcaption></figure><p class="case__credit">Figures from our team report.</p>
+          <div class="case__foot"><ul class="tags"><li>AirSim</li><li>Unreal Engine</li><li>PX4</li><li>PPO</li><li>Stable-Baselines3</li><li>ResNet-18</li></ul>
+          <p class="case__links"><a href="https://drive.google.com/drive/folders/15q1_YL-Nb-oDUG-Im5nODzGwUq3lgnSU?usp=sharing" target="_blank" rel="noopener">Report (PDF) <svg><use href="#i-ext"/></svg></a></p></div>
+        </template>
+      </article>
+
+      <!-- KARI -->
+      <article class="card" data-tags="ml vision industry space" data-reveal>
+        <div class="card__media">
+          <svg viewBox="0 0 320 180" aria-hidden="true">
+            <g class="tiles">
+              <rect x="40" y="24" width="74" height="56" rx="2" class="t1"/><rect x="122" y="24" width="74" height="56" rx="2" class="t2"/><rect x="204" y="24" width="74" height="56" rx="2" class="t3"/>
+              <rect x="40" y="88" width="74" height="56" rx="2" class="t2"/><rect x="122" y="88" width="74" height="56" rx="2" class="t3"/><rect x="204" y="88" width="74" height="56" rx="2" class="t1"/>
+            </g>
+            <g class="bbox"><rect style="--i:0" x="54" y="36" width="28" height="22"/><rect style="--i:1" x="150" y="44" width="34" height="26"/><rect style="--i:2" x="214" y="98" width="30" height="34"/><rect style="--i:3" x="132" y="104" width="22" height="20"/></g>
+            <rect class="scan" x="36" y="20" width="3" height="128"/>
+            <text class="mono-s" x="14" y="168">3,000+ multi-channel images</text>
+            <text class="mono-s" x="306" y="168" text-anchor="end">IoU eval 82.6% faster</text>
+          </svg>
+        </div>
+        <div class="card__body">
+          <p class="card__meta mono">e-Zest Solutions · client: KARI · 2019–2020</p>
+          <h3 class="card__title">Deep learning on satellite imagery</h3>
+          <p class="card__text">Rebuilt a deep-learning pipeline for the Korea Aerospace Research Institute after a year of missed accuracy targets.</p>
+          <p class="card__result"><span class="mono">Outcome</span> 92% IoU, almost double the previous team · phase 2 secured</p>
+          <ul class="tags"><li>TensorFlow</li><li>satellite imagery</li><li>IoU</li></ul>
+          <button class="card__open" type="button" data-case="case-kari">Read case study <svg><use href="#i-arrow"/></svg></button>
+        </div>
+        <template id="case-kari">
+          <p class="kicker mono">e-Zest Solutions, Pune · Data Scientist · client: Korea Aerospace Research Institute · 2019–2020</p>
+          <h3>Deep learning on multi-channel satellite imagery</h3>
+          <div class="case__grid">
+            <section><h4 class="mono">Challenge</h4><p>The client had gone about a year without reaching its required accuracy. The deep-learning pipeline on 3,000+ multi-channel satellite images was learning from training and annotation errors.</p></section>
+            <section><h4 class="mono">Approach</h4><ul><li>Planned the training-pipeline architecture around the data: orientation, zoom and colour channels.</li><li>Found and fixed the training and annotation errors.</li><li>Automated IoU scoring so every model change could be checked quickly.</li><li>Explained results in plain terms in weekly client meetings.</li></ul></section>
+            <section><h4 class="mono">Outcome</h4><ul><li><strong>92% IoU</strong>, almost double the previous team’s.</li><li>Scoring <strong>82.6% faster</strong>.</li><li>Demos helped secure <strong>phase 2</strong> of the project.</li></ul></section>
+          </div>
+          <div class="case__foot"><ul class="tags"><li>Python</li><li>TensorFlow</li><li>remote sensing</li><li>evaluation automation</li></ul></div>
+        </template>
+      </article>
+
+      <!-- Doc AI -->
+      <article class="card" data-tags="ml vision industry" data-reveal>
+        <div class="card__media">
+          <svg viewBox="0 0 320 180" aria-hidden="true">
+            <rect class="fl-p ln" x="96" y="12" width="124" height="156" rx="3"/>
+            <path class="ln-m" d="M108 28h64"/>
+            <g class="fields">
+              <rect style="--i:0" x="108" y="42" width="100" height="18" rx="2"/>
+              <rect style="--i:1" x="108" y="68" width="100" height="18" rx="2"/>
+              <rect style="--i:2" x="108" y="94" width="46" height="18" rx="2"/><rect style="--i:3" x="162" y="94" width="46" height="18" rx="2"/>
+              <rect style="--i:4" x="108" y="120" width="100" height="34" rx="2"/>
+            </g>
+            <g class="scrawl"><path d="M114 53c6-6 8 4 14-2s8 4 14 0 6 2 12-2"/><path d="M114 79c5-5 9 3 15-1s7 3 13-1"/><path d="M114 105c4-4 8 2 12-1s6 2 10 0"/><path d="M168 105c4-4 8 2 12-1"/><path d="M114 134c6-5 9 3 15-1s8 4 14-1 7 3 12 0M114 146c5-4 8 2 13-1"/></g>
+            <rect class="scan-h" x="98" y="14" width="120" height="3"/>
+            <path class="ln-b" d="M232 90h30M256 84l6 6-6 6"/>
+            <text class="mono-s json" x="270" y="94">{ }</text>
+            <text class="mono-s" x="14" y="40">homography</text><text class="mono-s" x="14" y="56">segmentation</text><text class="mono-s" x="14" y="72">classification</text>
+            <text class="mono-s" x="14" y="168">2M+ images · GDPR</text>
+          </svg>
+        </div>
+        <div class="card__body">
+          <p class="card__meta mono">e-Zest Solutions · client: Docbyte, Belgium · 2019–2020</p>
+          <h3 class="card__title">Document AI for handwritten forms</h3>
+          <p class="card__text">An end-to-end vision pipeline that reads handwritten Dutch accident forms where cloud OCR failed.</p>
+          <p class="card__result"><span class="mono">Outcome</span> 98% on handwritten IDs · ~2 weeks → ~2 min per form</p>
+          <ul class="tags"><li>OpenCV</li><li>deep learning</li><li>AWS</li></ul>
+          <button class="card__open" type="button" data-case="case-docai">Read case study <svg><use href="#i-arrow"/></svg></button>
+        </div>
+        <template id="case-docai">
+          <p class="kicker mono">e-Zest Solutions, Pune · ML Intern → Data Scientist · client: Docbyte, Belgium · 2019–2020</p>
+          <h3>Document AI for handwritten Dutch accident forms</h3>
+          <div class="case__grid">
+            <section><h4 class="mono">Challenge</h4><p>Extract handwritten fields from scanned Dutch accident forms, 2M+ images, under GDPR. Google Cloud Vision and Amazon Textract gave unusable results on these forms.</p></section>
+            <section><h4 class="mono">Approach</h4><ul><li>Led the project technically.</li><li>A segmentation model isolates the form; homography and skew correction align it to the template; computer vision locates each field.</li><li>A custom handwriting recognition model in TensorFlow, using transfer learning on ResNet-152 and the Object Detection API.</li><li>Bi-weekly client demos; led data annotation with 5+ associates and interns; deployed on AWS GPUs with the DevOps team.</li></ul></section>
+            <section><h4 class="mono">Outcome</h4><ul><li><strong>98% accuracy</strong> on handwritten alphanumeric licence identifiers.</li><li>Processing cut from about <strong>two weeks to about two minutes</strong> per form, meeting the client’s target.</li><li>Mentored colleagues and interns along the way.</li></ul></section>
+            <section><h4 class="mono">Also at e-Zest</h4><p>As an intern, a conversational AI assistant with face recognition for 300+ users. Runner-up at the e-Zest Megathon 2019 with vision-based rescue using drones.</p></section>
+          </div>
+          <div class="case__foot"><ul class="tags"><li>Python</li><li>OpenCV</li><li>deep learning</li><li>AWS</li><li>GDPR</li></ul></div>
+        </template>
+      </article>
+
+      <!-- DRDO -->
+      <article class="card" data-tags="vision industry" data-reveal>
+        <div class="card__media">
+          <svg viewBox="0 0 320 180" aria-hidden="true">
+            <g class="noise"><circle cx="40" cy="40" r="1.5"/><circle cx="90" cy="130" r="1.5"/><circle cx="250" cy="50" r="1.5"/><circle cx="280" cy="140" r="1.5"/><circle cx="60" cy="100" r="1.5"/><circle cx="210" cy="150" r="1.5"/><circle cx="150" cy="30" r="1.5"/><circle cx="300" cy="90" r="1.5"/></g>
+            <path id="tgtPath" d="M160 90 C 230 30, 290 80, 230 130 S 90 150, 80 90 S 120 40, 160 90 Z" fill="none"/>
+            <g class="tgt-obj"><path d="M-6 0 0 -6 6 0 0 6Z"/>
+              <animateMotion dur="6s" repeatCount="indefinite"><mpath href="#tgtPath"/></animateMotion>
+            </g>
+            <g class="trk"><rect x="-16" y="-16" width="32" height="32"/><path d="M-26 0h8M18 0h8M0 -26v8M0 18v8"/>
+              <animateMotion dur="6s" begin="-0.12s" repeatCount="indefinite"><mpath href="#tgtPath"/></animateMotion>
+            </g>
+            <text class="mono-s" x="14" y="22">KCF · MOSSE · CSRT · CNN</text>
+            <text class="mono-s" x="306" y="174" text-anchor="end">Jetson TX2 · 25 FPS @ 720p</text>
+          </svg>
+        </div>
+        <div class="card__body">
+          <p class="card__meta mono">DRDO · Research Centre Imarat · 2017–2018</p>
+          <h3 class="card__title">Real-time embedded vision for surveillance</h3>
+          <p class="card__text">Benchmarked visual trackers on an NVIDIA Jetson and sped up detection with CUDA.</p>
+          <p class="card__result"><span class="mono">Outcome</span> 25 FPS on 720p · 40% lower detection latency</p>
+          <ul class="tags"><li>CUDA</li><li>Jetson TX2</li><li>OpenCV</li></ul>
+          <button class="card__open" type="button" data-case="case-drdo">Read case study <svg><use href="#i-arrow"/></svg></button>
+        </div>
+        <template id="case-drdo">
+          <p class="kicker mono">Defence Research and Development Organisation · Research Intern · Hyderabad · Dec 2017 – May 2018</p>
+          <h3>Real-time embedded vision for surveillance</h3>
+          <div class="case__grid">
+            <section><h4 class="mono">Challenge</h4><p>Real-time visual tracking for surveillance on embedded hardware, under camera shake and high rotation speeds.</p></section>
+            <section><h4 class="mono">Approach</h4><ul><li>Benchmarked 8+ visual trackers (KCF, MOSSE, CSRT, CNN-based) on an NVIDIA Jetson TX2.</li><li>Compared FFT libraries and accelerated an FFT-based detection pipeline with CUDA cuFFT.</li><li>Recommended CUDA on the GPU and Intel fast-math functions on the CPU, presented to senior scientists.</li><li>Built an in-house Linux package repository so systems could be installed and migrated safely in an isolated environment.</li></ul></section>
+            <section><h4 class="mono">Outcome</h4><ul><li><strong>25 FPS</strong> on 720p video.</li><li><strong>40% lower</strong> detection latency.</li></ul></section>
+          </div>
+          <div class="case__foot"><ul class="tags"><li>C++</li><li>Python</li><li>CUDA / cuFFT</li><li>OpenCV</li><li>NVIDIA Jetson</li></ul>
+          <p class="case__links"><a href="https://www.drdo.gov.in" target="_blank" rel="noopener">drdo.gov.in <svg><use href="#i-ext"/></svg></a></p></div>
+        </template>
+      </article>
+
+      <!-- CubeSat -->
+      <article class="card" data-tags="space" data-reveal>
+        <div class="card__media">
+          <svg viewBox="0 0 320 180" aria-hidden="true">
+            <rect class="eclipse" x="200" y="0" width="120" height="180"/>
+            <text class="mono-s" x="306" y="22" text-anchor="end">eclipse</text>
+            <circle class="earth" cx="160" cy="330" r="210"/>
+            <path id="orbitPath" class="orbit" d="M-10 150 Q160 -10 330 150"/>
+            <g class="sat"><rect class="fl-i" x="-5" y="-5" width="10" height="10" rx="1"/><path class="ln-b" d="M-16 0h-2M16 0h2"/><rect class="panel" x="-17" y="-3" width="10" height="6"/><rect class="panel" x="7" y="-3" width="10" height="6"/>
+              <animateMotion dur="7s" repeatCount="indefinite"><mpath href="#orbitPath"/></animateMotion>
+            </g>
+            <g class="batt"><rect class="ln" x="20" y="16" width="44" height="18" rx="2"/><rect class="fl-i" x="64" y="21" width="3" height="8"/><rect class="batt-lvl" x="23" y="19" width="38" height="12"/></g>
+            <text class="mono-s" x="72" y="30">KiBaM</text>
+            <text class="mono-s" x="14" y="174">priced timed automata · UPPAAL CORA</text>
+          </svg>
+        </div>
+        <div class="card__body">
+          <p class="card__meta mono">ASU · Safe Autonomy of CPS · 2021</p>
+          <h3 class="card__title">Battery-aware scheduling for a LEO CubeSat</h3>
+          <p class="card__text">CubeSat jobs modelled as priced timed automata with a kinetic battery model, formally verified deadlock-free.</p>
+          <p class="card__result"><span class="mono">Outcome</span> Verified in UPPAAL CORA</p>
+          <ul class="tags"><li>UPPAAL</li><li>formal methods</li><li>KiBaM</li></ul>
+          <button class="card__open" type="button" data-case="case-cubesat">Read case study <svg><use href="#i-arrow"/></svg></button>
+        </div>
+        <template id="case-cubesat">
+          <p class="kicker mono">Arizona State University · 2021</p>
+          <h3>Battery-aware scheduling for a LEO CubeSat</h3>
+          <div class="case__grid">
+            <section><h4 class="mono">Challenge</h4><p>A small satellite in low Earth orbit has to run its jobs on a battery that charges in sunlight and drains in eclipse, without ever deadlocking.</p></section>
+            <section><h4 class="mono">Approach</h4><ul><li>Modelled the CubeSat as priced timed automata with a kinetic battery model (KiBaM).</li><li>Safe and critical power modes, and guarded jobs (ADCS, UHF radio, camera).</li><li>Simulated and formally verified in UPPAAL CORA.</li></ul></section>
+            <section><h4 class="mono">Outcome</h4><p>A schedule model verified <strong>deadlock-free</strong>.</p></section>
+          </div>
+          <div class="case__foot"><ul class="tags"><li>UPPAAL CORA</li><li>timed automata</li><li>formal verification</li><li>KiBaM</li></ul>
+          <p class="case__links"><a href="https://drive.google.com/drive/folders/1MJ_RP3rN4Gs_ZGmVof9WhLn496CL6hdn?usp=sharing" target="_blank" rel="noopener">Report (PDF) <svg><use href="#i-ext"/></svg></a></p></div>
+        </template>
+      </article>
+
+      <!-- Sky-Hook -->
+      <article class="card" data-tags="space" data-reveal>
+        <div class="card__media">
+          <svg viewBox="0 0 320 180" aria-hidden="true">
+            <circle class="earth" cx="160" cy="360" r="230"/>
+            <circle class="orbit" cx="160" cy="360" r="300" fill="none"/>
+            <g class="tether"><path class="ln" d="M160 -10 V130"/><circle class="fl-i" cx="160" cy="60" r="6"/><circle class="fl-b" cx="160" cy="-10" r="4"/><circle class="fl-a" cx="160" cy="130" r="4"/></g>
+            <text class="mono-s" x="14" y="22">TRL · tether scaling</text>
+            <text class="mono-s" x="306" y="22" text-anchor="end">Fusion 360</text>
+          </svg>
+        </div>
+        <div class="card__body">
+          <p class="card__meta mono">ASU · Space Business &amp; Entrepreneurship · 2021</p>
+          <h3 class="card__title">Sky-Hook space tether proposal</h3>
+          <p class="card__text">A rotating tether as an alternative to rocket launches, from physics to business plan.</p>
+          <p class="card__result"><span class="mono">Scope</span> TRL analysis · tether scaling · simulation · business plan</p>
+          <ul class="tags"><li>Fusion 360</li><li>TRL</li><li>business plan</li></ul>
+          <button class="card__open" type="button" data-case="case-skyhook">Read case study <svg><use href="#i-arrow"/></svg></button>
+        </div>
+        <template id="case-skyhook">
+          <p class="kicker mono">Arizona State University · 2021</p>
+          <h3>Sky-Hook space tether proposal</h3>
+          <div class="case__grid">
+            <section><h4 class="mono">Idea</h4><p>A sky-hook, a long rotating tether in orbit, as an alternative to rocket launches for reaching space.</p></section>
+            <section><h4 class="mono">Work</h4><ul><li>Technology readiness (TRL) analysis.</li><li>Tether scaling.</li><li>Fusion 360 simulation.</li><li>A business plan.</li></ul></section>
+          </div>
+          <div class="case__foot"><ul class="tags"><li>Fusion 360</li><li>systems engineering</li><li>space business</li></ul></div>
+        </template>
+      </article>
+
+    </div>
+    <p class="cards__more" data-reveal>More code on <a href="https://github.com/dee6600" target="_blank" rel="noopener">github.com/dee6600 <svg><use href="#i-ext"/></svg></a></p>
   </div>
 </section>
 
-<section class="contact contact--cta" id="cta">
+<!-- ============================ RESEARCH ============================ -->
+<section class="section" id="research">
   <div class="wrap">
-    <div class="cta" data-reveal>
-      <p class="sec-label mono"><span>03</span> Next step</p>
-      <h2 class="contact__title">Have a role, a lab or a project in mind?</h2>
-      <p class="contact__lead">PhD positions in safe and secure robot autonomy, robotics and autonomy roles, or an R&amp;D project you want built and tested properly.</p>
-      <div class="cta__actions">
-        <a class="btn btn--solid" href="contact.html">Contact and CVs <svg><use href="#i-arrow"/></svg></a>
-        <a class="btn btn--ghost" href="mailto:dreddiyar@gmail.com">Email me</a>
+    <header class="sec-head" data-reveal>
+      <p class="sec-label mono"><span>03</span> Research</p>
+      <h2 class="sec-title">When does a robot deserve our trust?</h2>
+      <p class="sec-lead">Autonomous robots are leaving the lab faster than we can say when they deserve our trust, and I want to help close that gap. I build safe and secure robot autonomy with reinforcement learning, using drones as my current testbed.</p>
+    </header>
+
+    <div class="arc" data-reveal>
+      <svg class="arc__path" viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true">
+        <path id="arcPath" d="M30 90 C 200 90, 260 30, 500 30 S 800 90, 970 40" pathLength="1"/>
+        <g class="arc__drone">
+          <path d="M-7 -7 7 7M7 -7 -7 7"/><circle r="3.5"/>
+          <animateMotion dur="9s" repeatCount="indefinite" rotate="auto" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath href="#arcPath"/></animateMotion>
+        </g>
+      </svg>
+      <ol class="arc__steps">
+        <li class="arc__step">
+          <p class="arc__when mono">Now</p>
+          <h3>Fault-tolerant flight</h3>
+          <p>A learned policy that recovers a quadrotor from rotor faults its autopilot never notices.</p>
+        </li>
+        <li class="arc__step">
+          <p class="arc__when mono">Next</p>
+          <h3>Adversarial robustness</h3>
+          <p>Robots that detect and survive adversarial threats such as spoofed sensors and attacks on learned policies.</p>
+        </li>
+        <li class="arc__step">
+          <p class="arc__when mono">Ahead</p>
+          <h3>AI safety, security &amp; policy</h3>
+          <p>Carry the evidence into technology policy, so autonomous systems are safe by design and accountable in practice.</p>
+        </li>
+      </ol>
+      <ul class="chips chips--quiet" aria-label="Research keywords">
+        <li>robotics AI security</li><li>AI safety</li><li>safe reinforcement learning</li><li>mobile &amp; aerial robots</li><li>fault-tolerant control</li><li>adversarial robustness</li><li>technology policy</li>
+      </ul>
+    </div>
+
+    <!-- Flagship study -->
+    <article class="study" id="rotor-faults">
+      <header class="study__head" data-reveal>
+        <p class="kicker mono"><span class="badge badge--amber">Flagship · [M1]</span> Independent research · 2025–2026 · manuscript in preparation</p>
+        <h3 class="study__title">Learned mission-level recovery from partial rotor faults</h3>
+        <p class="study__sub">Trained in Isaac Lab, judged with PX4 in the loop.</p>
+      </header>
+
+      <div class="study__grid">
+        <div class="study__text" data-reveal>
+          <div class="pfme">
+            <section><h4 class="mono">Problem</h4><p>A rotor that loses part of its thrust is a quiet failure. In a 750-flight fault dataset, PX4’s built-in failure detector stayed silent on <strong>all 178 flights with a mild fault</strong>, while the autopilot compensated and flew on degraded. Hover needs about 59% of each rotor’s thrust, so beyond about 41% loss no controller can stay level. The question is what to do before that limit.</p></section>
+            <section><h4 class="mono">Platform</h4><p>A PX4-in-the-loop stack (stock PX4 v1.17, Gazebo, ROS 2) with a C++ fault-injection plugin and isolated parallel simulations, plus a separate Isaac Lab environment with a PyTorch port of PX4’s controller that passes 16/16 closed-loop agreement checks and runs up to 32,768 drones on one GPU. The two simulators share only versioned specification files.</p></section>
+            <section><h4 class="mono">Method</h4><p>A rotor-symmetric GRU-ensemble fault detector, and a mission-level PPO policy that chooses speed, altitude and when to land at 5 Hz. It sits above an unmodified autopilot and never commands the motors directly.</p></section>
+            <section><h4 class="mono">Evaluation</h4><p>A pre-registered, Bonferroni-corrected study of 9,054 PX4 flights, plus 13 unseen generalisation settings.</p></section>
+            <section class="pfme__honest"><h4 class="mono">What it doesn’t do</h4><p>The policy finishes far more missions but <strong>does not reduce crashes</strong>, and a perfect, delayed or absent detector changes no outcome measurably. Both results are reported in the study.</p></section>
+          </div>
+        </div>
+
+        <div class="study__vis" data-reveal>
+          <figure class="trace">
+            <figcaption class="trace__cap mono"><span>FIG. 02 · How a quiet rotor fault unfolds</span><span>illustrative</span></figcaption>
+            <svg viewBox="0 0 600 330" role="img" aria-labelledby="traceT traceD">
+              <title id="traceT">Fault timeline</title>
+              <desc id="traceD">Rotor 3 thrust drops to 70 percent at fault onset. PX4's failure detector stays flat. The GRU detector flags the fault 0.88 seconds later. Mission progress for the learned policy continues to completion, while the land-on-detection baseline stops at detection.</desc>
+              <g class="tr-grid">
+                <path d="M70 20V310M170 20V310M270 20V310M370 20V310M470 20V310M570 20V310"/>
+              </g>
+              <g class="tr-lanes mono">
+                <text x="8" y="44">R3 thrust</text>
+                <text x="8" y="118">PX4 alarm</text>
+                <text x="8" y="168">GRU flag</text>
+                <text x="8" y="232">Mission</text>
+              </g>
+              <line class="tr-axis" x1="70" y1="88" x2="580" y2="88"/>
+              <line class="tr-axis" x1="70" y1="132" x2="580" y2="132"/>
+              <line class="tr-axis" x1="70" y1="182" x2="580" y2="182"/>
+              <line class="tr-axis" x1="70" y1="300" x2="580" y2="300"/>
+              <path class="tr-l tr-thrust" pathLength="1" d="M70 34 H210 L222 58 H580"/>
+              <text class="tr-note tr-n1" x="228" y="74">70% thrust</text>
+              <path class="tr-l tr-px4" pathLength="1" d="M70 130 H580"/>
+              <text class="tr-note tr-n2" x="400" y="122">silent: no alarm raised</text>
+              <path class="tr-l tr-gru" pathLength="1" d="M70 180 H266 V154 H580"/>
+              <path class="tr-l tr-pol" pathLength="1" d="M70 298 L266 250 L320 238 C 400 222, 480 206, 560 196"/>
+              <path class="tr-l tr-base" pathLength="1" d="M70 298 L266 250 L282 300"/>
+              <circle class="tr-end" cx="560" cy="196" r="5"/>
+              <line class="tr-cursor" x1="70" y1="20" x2="70" y2="310"/>
+              <text class="tr-note tr-n3" x="470" y="186">policy: mission complete</text>
+              <text class="tr-note tr-n4" x="290" y="292">baseline lands, mission ends</text>
+              <g class="tr-mark">
+                <line x1="214" y1="20" x2="214" y2="310"/>
+                <line x1="266" y1="20" x2="266" y2="310"/>
+                <text x="210" y="16" text-anchor="end">fault onset</text>
+                <text x="270" y="16">detected +0.88 s</text>
+              </g>
+            </svg>
+          </figure>
+
+          <figure class="video-card">
+            <video class="lazy-video" muted loop playsinline preload="none"
+              poster="https://dee6600.github.io/aero-safe-rl-site/media/isaac_wide_poster.jpg"
+              src="https://dee6600.github.io/aero-safe-rl-site/media/isaac_wide.mp4"
+              aria-label="Isaac Sim training: 64 drones flying at once, each with its own rotor fault"></video>
+            <figcaption class="mono">Isaac Sim · 64 drones at once, each with its own rotor fault from none to 70% · 4× speed</figcaption>
+          </figure>
+
+          <figure class="video-card">
+            <video class="lazy-video" muted loop playsinline preload="none"
+              poster="https://dee6600.github.io/aero-safe-rl-site/media/isaac_closeup_poster.jpg"
+              src="https://dee6600.github.io/aero-safe-rl-site/media/isaac_closeup.mp4"
+              aria-label="Isaac Sim close-up: one drone flying the trained policy"></video>
+            <figcaption class="mono">Isaac Sim close-up · one drone flying the trained policy · 4× speed</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <ul class="kpis">
+        <li data-reveal><b>0 / 178</b><span>mild-fault flights where PX4’s own detector raised an alarm</span></li>
+        <li data-reveal><b>95%</b><span>of weak faults found by the GRU ensemble, 98.6% on the correct rotor</span></li>
+        <li data-reveal><b>0.88 s</b><span>median detection delay, 0.018 severity error</span></li>
+        <li data-reveal><b>98% <small>vs</small> 29%</b><span>missions finished vs land-on-detection at 20–35% thrust loss</span></li>
+        <li data-reveal><b>21% <small>vs</small> 1%</b><span>missions finished just below the hover limit</span></li>
+        <li data-reveal><b>30 / 32</b><span>crash conditions where Isaac predictions fell inside PX4’s 95% interval</span></li>
+      </ul>
+
+      <div class="study__links" data-reveal>
+        <a class="btn btn--solid" href="https://dee6600.github.io/aero-safe-rl-site/" target="_blank" rel="noopener">Replay every flight in 3D <svg><use href="#i-ext"/></svg></a>
+        <a class="btn btn--ghost" href="#contact">Code &amp; flight logs on request</a>
+      </div>
+    </article>
+
+    <!-- Second study -->
+    <article class="study study--alt" id="hand-adapter">
+      <div class="study__grid study__grid--flip">
+        <div class="study__vis" data-reveal>
+          <figure class="video-card">
+            <video class="lazy-video" muted loop playsinline preload="none" poster="assets/media/hand-tracking.jpg" src="assets/media/hand-tracking.mp4" aria-label="Head-mounted video with tracked hand detections"></video>
+            <figcaption class="mono">Egocentric work video · tracked hands with every decision tagged</figcaption>
+          </figure>
+          <figure class="video-card">
+            <video class="lazy-video" muted loop playsinline preload="none" poster="assets/media/hand-pipeline.jpg" src="assets/media/hand-pipeline.mp4" aria-label="Adapter output with each kept, removed or filled box tagged"></video>
+            <figcaption class="mono">Adapter output · each kept, removed or filled box carries its tag</figcaption>
+          </figure>
+        </div>
+        <div class="study__text" data-reveal>
+          <p class="kicker mono"><span class="badge">[M2]</span> Manuscript complete · arXiv submission pending · 2026</p>
+          <h3 class="study__title">A quality adapter for egocentric hand detection</h3>
+          <p>A detector-agnostic post-processing layer that corrects a hand detector’s false positives and missed detections <strong>without retraining it</strong>, and records every decision as an auditable tag.</p>
+          <p>There was no ground truth, so I calibrated every threshold from the data’s own distributions on 39 head-mounted stereo clips, then evaluated by ablation, sensitivity sweeps and a masked-gap self-consistency test. The stereo-depth stage did not generalise, so I said so and made it opt-in.</p>
+          <ul class="mini-stats">
+            <li><b>85,786</b> frames</li>
+            <li><b>153,876</b> detections</li>
+            <li><b>37</b> occupations</li>
+            <li><b>76–78%</b> of 1–10-frame gaps refilled</li>
+            <li><b>&lt;1.2%</b> false fills</li>
+            <li><b>211</b> tests reproduce 122 paper values</li>
+          </ul>
+          <div class="study__links">
+            <a class="btn btn--ghost" href="https://github.com/dee6600/Hands_Detection_Quality_Adapter" target="_blank" rel="noopener"><svg><use href="#i-github"/></svg> Code &amp; paper sources</a>
+            <a class="btn btn--ghost" href="https://doi.org/10.5281/zenodo.23056146" target="_blank" rel="noopener">Dataset on Zenodo <svg><use href="#i-ext"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <ol class="pipeline" aria-label="Six-stage adapter pipeline" data-reveal>
+        <li style="--i:0"><span class="mono">01</span>Geometric filtering</li>
+        <li style="--i:1"><span class="mono">02</span>Tracking</li>
+        <li style="--i:2"><span class="mono">03</span>Temporal rejection</li>
+        <li style="--i:3"><span class="mono">04</span>Gap interpolation</li>
+        <li style="--i:4"><span class="mono">05</span>Track-ranked selection</li>
+        <li style="--i:5" class="is-opt"><span class="mono">06</span>Stereo depth <em>opt-in</em></li>
+      </ol>
+      <div class="study__figs" data-reveal>
+        <figure class="case__fig"><img src="assets/media/hand-outcomes.webp" alt="Bar chart of detection outcomes across all 39 clips" loading="lazy" decoding="async" width="1299" height="685"><figcaption class="mono">Outcome of every detection across all 39 clips: kept, removed for a recorded cause, or interpolated</figcaption></figure>
+        <figure class="case__fig"><img src="assets/media/hand-dropout.webp" alt="Self-consistency test results for refilled gaps" loading="lazy" decoding="async" width="1296" height="772"><figcaption class="mono">Synthetic-dropout test: masked frames refilled, and context frames filled in error</figcaption></figure>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============================ FIELD NOTES ============================ -->
+<section class="section section--band" id="notes">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="sec-label mono"><span>04</span> Field notes</p>
+      <h2 class="sec-title">What broke, and what I did about it.</h2>
+      <p class="sec-lead">Most of the work is finding out where a number looked fine, or a system looked finished, and wasn’t. A few entries from the notebook.</p>
+    </header>
+
+    <div class="notes">
+      <article class="note" data-reveal>
+        <p class="note__no mono">Entry 01 · Neural inverse kinematics · ASU</p>
+        <h3>A “74% accurate” model that missed by half the arm’s reach</h3>
+        <dl>
+          <div><dt class="mono">Observed</dt><dd>Keras reported 74% accuracy for a solver-labelled neural IK model on RRR and RPP arms. That number hid misses larger than half the arm’s reach.</dd></div>
+          <div><dt class="mono">Cause</dt><dd>Inconsistent training labels.</dd></div>
+          <div><dt class="mono">Fix</dt><dd>Exact labels and sine–cosine outputs.</dd></div>
+          <div class="note__out"><dt class="mono">Result</dt><dd>43× more accurate at the median, 200× on the hardest targets, and a 3.5× faster solver when used as a warm start.</dd></div>
+        </dl>
+      </article>
+
+      <article class="note" data-reveal>
+        <p class="note__no mono">Entry 02 · Rotor-fault recovery</p>
+        <h3>The autopilot’s own detector never fired</h3>
+        <dl>
+          <div><dt class="mono">Observed</dt><dd>In 750 fault flights, PX4’s built-in failure detector stayed silent on all 178 flights with a mild fault. The drone flew on, degraded.</dd></div>
+          <div><dt class="mono">Fix</dt><dd>A rotor-symmetric GRU ensemble, compared against random-forest and rule-based baselines.</dd></div>
+          <div class="note__out"><dt class="mono">Result</dt><dd>95% of weak faults found, 0.88 s median delay, the correct rotor 98.6% of the time.</dd></div>
+        </dl>
+      </article>
+
+      <article class="note note--neg" data-reveal>
+        <p class="note__no mono">Entry 03 · Pre-registered evaluation</p>
+        <h3>More missions finished, but not fewer crashes</h3>
+        <dl>
+          <div><dt class="mono">Observed</dt><dd>The policy finishes 98% vs 29% of missions at 20–35% thrust loss, but it does not reduce crashes. A perfect, delayed or absent detector changes no outcome measurably.</dd></div>
+          <div><dt class="mono">Response</dt><dd>I fixed the analysis plan before running it and corrected for multiple comparisons, so the result stands as measured.</dd></div>
+          <div class="note__out"><dt class="mono">Why it matters</dt><dd>A negative result tells the next researcher where the real problem is.</dd></div>
+        </dl>
+      </article>
+
+      <article class="note" data-reveal>
+        <p class="note__no mono">Entry 04 · Hand-detection adapter</p>
+        <h3>No ground truth, and one stage that didn’t generalise</h3>
+        <dl>
+          <div><dt class="mono">Observed</dt><dd>85,786 frames with no labels to check against, and a stereo-depth stage that worked on some clips but not others.</dd></div>
+          <div><dt class="mono">Fix</dt><dd>Thresholds calibrated from the data’s own distributions; a masked-gap self-consistency test; stereo depth made opt-in and reported.</dd></div>
+          <div class="note__out"><dt class="mono">Result</dt><dd>76–78% of short gaps refilled at under 1.2% false fills; 211 tests reproduce every reported value.</dd></div>
+        </dl>
+      </article>
+
+      <article class="note" data-reveal>
+        <p class="note__no mono">Entry 05 · Wheel.me, Detroit</p>
+        <h3>What a 2D LiDAR can’t see while reversing</h3>
+        <dl>
+          <div><dt class="mono">Observed</dt><dd>A reversing robot could make contact with an overhanging structure, such as a tugger’s overhang, that its 2D LiDAR missed, and it did not stop after contact.</dd></div>
+          <div><dt class="mono">Fix</dt><dd>A wheel-slip framework that compares LiDAR localization with wheel odometry and stops the motors when they disagree. I led its edge-case verification.</dd></div>
+          <div class="note__out"><dt class="mono">Result</dt><dd>Approved by the General Motors safety team, on robots working next to people.</dd></div>
+        </dl>
+      </article>
+
+      <article class="note" data-reveal>
+        <p class="note__no mono">Entry 06 · Satellite imagery for KARI</p>
+        <h3>A model that was learning from wrong labels</h3>
+        <dl>
+          <div><dt class="mono">Observed</dt><dd>The Korea Aerospace Research Institute had gone about a year without reaching its required accuracy. The pipeline on 3,000+ multi-channel satellite images was learning from training and annotation errors.</dd></div>
+          <div><dt class="mono">Fix</dt><dd>Re-planned the training pipeline around the data (orientation, zoom, colour channels), fixed the errors and automated IoU scoring.</dd></div>
+          <div class="note__out"><dt class="mono">Result</dt><dd>92% IoU, almost double the previous team’s; scoring 82.6% faster; demos helped secure phase 2.</dd></div>
+        </dl>
+      </article>
+
+      <article class="note" data-reveal>
+        <p class="note__no mono">Entry 07 · Wheel.me fleet tools</p>
+        <h3>Firmware versions that stayed wrong</h3>
+        <dl>
+          <div><dt class="mono">Observed</dt><dd>The fleet app sometimes showed completely wrong firmware versions for a robot, and they stayed wrong until someone refreshed and re-synced it. Telemetry could arrive up to about 70 seconds late.</dd></div>
+          <div><dt class="mono">Fix</dt><dd>Two tools on one design, with CAN-bus data brought into ROS and sent to the app over MQTT at a set sync rate: a firmware reporting tool that copes with subsystems starting at different times, and reusable telemetry middleware.</dd></div>
+          <div class="note__out"><dt class="mono">Result</dt><dd>Version mismatches fixed and telemetry down to 1–2 seconds. Debugging and updating robots got much faster.</dd></div>
+        </dl>
+      </article>
+
+      <article class="note" data-reveal>
+        <p class="note__no mono">Entry 08 · Document AI for Docbyte</p>
+        <h3>When cloud OCR couldn’t read the handwriting</h3>
+        <dl>
+          <div><dt class="mono">Observed</dt><dd>Handwritten Dutch accident forms, 2M+ images under GDPR. Google Cloud Vision and Amazon Textract gave unusable results on them.</dd></div>
+          <div><dt class="mono">Fix</dt><dd>A segmentation model isolates the form, computer vision finds the fields, and a custom handwriting model in TensorFlow (transfer learning on ResNet-152) reads them.</dd></div>
+          <div class="note__out"><dt class="mono">Result</dt><dd>98% accuracy on handwritten licence identifiers; about two weeks of processing per form cut to about two minutes.</dd></div>
+        </dl>
+      </article>
+
+      <article class="note" data-reveal>
+        <p class="note__no mono">Entry 09 · Gait Workshop, Shegaon</p>
+        <h3>One week to build, two days in the field</h3>
+        <dl>
+          <div><dt class="mono">Observed</dt><dd>120 runners at an outdoor workshop in the heat, and a system that had to run fully offline. The planned pose model, MediaPipe, aborted on Apple-silicon Macs in its latest release and lost legs in back views.</dd></div>
+          <div><dt class="mono">Fix</dt><dd>Compared models on real running clips and switched to RTMPose-m (Halpe-26, with heel and toe points) on the runner’s crop, batched on the Mac GPU. Every run is queued so parallel workers process earlier runners while new ones are filmed.</dd></div>
+          <div class="note__out"><dt class="mono">Result</dt><dd>Heel and toe stayed on the shoes through every pass; all 120 runners processed, about 3 minutes per runner on average.</dd></div>
+        </dl>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ JOURNEY ============================ -->
+<section class="section" id="journey">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="sec-label mono"><span>05</span> Journey</p>
+      <h2 class="sec-title">The path so far.</h2>
+      <p class="sec-lead">From line-follower robots and CUDA experiments to robots in car plants and drones that fly through faults. Each stop, with what was hard about it.</p>
+    </header>
+
+    <ol class="timeline" id="timeline">
+      <li class="tl__rail" aria-hidden="true"><span class="tl__fill"></span><span class="tl__drone"><svg viewBox="-12 -12 24 24"><path d="M-7 -7 7 7M7 -7 -7 7"/><circle r="3.5"/><circle cx="-7" cy="-7" r="3"/><circle cx="7" cy="-7" r="3"/><circle cx="-7" cy="7" r="3"/><circle cx="7" cy="7" r="3"/></svg></span></li>
+
+      <li class="tl" data-reveal>
+        <p class="tl__when mono">2014 – 2018</p>
+        <div class="tl__card">
+          <h3>B.Tech. Computer Science &amp; Engineering</h3>
+          <p class="tl__org">Rajarambapu Institute of Technology (Shivaji University), India · GPA 3.64 · First Class with Distinction</p>
+          <p>Line-follower robots and CUDA and OpenMP experiments. As an Academic Research Fellow (2017–18), I built a low-cost 2D gait analysis system for walking abnormalities: handheld cameras, YOLO and classical image processing to find body markers and compute joint angles.</p>
+          <p class="tl__out"><span class="mono">Outcome</span> Co-authored review paper in IJARIIT (2018) · TCS CodeVita finalist, 2016 and 2017</p>
+        </div>
+      </li>
+
+      <li class="tl" data-reveal>
+        <p class="tl__when mono">Jun – Aug 2017</p>
+        <div class="tl__card">
+          <h3>Research Intern</h3>
+          <p class="tl__org">Mutha Founders, Satara, India</p>
+          <p class="tl__ch"><span class="mono">Challenge</span> Visual quality control on a factory line.</p>
+          <p>A part detector and a defect and deformity detector for 1,300+ engine parts using Haar cascades.</p>
+          <p class="tl__out"><span class="mono">Outcome</span> Prototype deployed on a Raspberry Pi</p>
+        </div>
+      </li>
+
+      <li class="tl" data-reveal>
+        <p class="tl__when mono">Dec 2017 – May 2018</p>
+        <div class="tl__card">
+          <h3>Research Intern</h3>
+          <p class="tl__org">DRDO, Research Centre Imarat, Hyderabad</p>
+          <p class="tl__ch"><span class="mono">Challenge</span> Real-time surveillance vision on embedded hardware.</p>
+          <p>Benchmarked 8+ visual trackers on an NVIDIA Jetson TX2 and accelerated an FFT-based detector with CUDA cuFFT.</p>
+          <p class="tl__out"><span class="mono">Outcome</span> 25 FPS on 720p · 40% lower latency · CUDA and fast-math recommendations presented to senior scientists</p>
+        </div>
+      </li>
+
+      <li class="tl" data-reveal>
+        <p class="tl__when mono">Mar 2019 – Oct 2020</p>
+        <div class="tl__card">
+          <h3>ML Intern → Data Scientist</h3>
+          <p class="tl__org">e-Zest Solutions, Pune</p>
+          <p class="tl__ch"><span class="mono">Challenge</span> Client pipelines at scale: satellite imagery with flawed labels, and 2M+ handwritten forms under GDPR.</p>
+          <p>Rebuilt the satellite pipeline for the Korea Aerospace Research Institute and led the document-AI pipeline for Docbyte, Belgium. Mentored colleagues and interns.</p>
+          <p class="tl__out"><span class="mono">Outcome</span> 92% IoU, almost double the previous team · 98% on handwritten IDs · runner-up, e-Zest Megathon 2019</p>
+        </div>
+      </li>
+
+      <li class="tl" data-reveal>
+        <p class="tl__when mono">Jan 2021 – Dec 2022</p>
+        <div class="tl__card">
+          <h3>M.S. Robotics &amp; Autonomous Systems (AI)</h3>
+          <p class="tl__org">Arizona State University, USA · GPA 3.73</p>
+          <p class="tl__ch"><span class="mono">The shift</span> From data science into robotics, control and reinforcement learning.</p>
+          <p>Perception in Robotics (A+), Autonomous Exploration Systems (A+), RL for robotics, safe autonomy of cyber-physical systems, multi-robot systems, modelling and control. Flew PX4 drones in the ASU Drone Studio and joined the ASU Air Devils (AIAA Design/Build/Fly).</p>
+          <p class="tl__out"><span class="mono">Outcome</span> A propeller-failure RL project that started my fault-tolerant flight research</p>
+        </div>
+      </li>
+
+      <li class="tl" data-reveal>
+        <p class="tl__when mono">Jan 2023 – Sep 2023</p>
+        <div class="tl__card">
+          <h3>Robotics Deployment Engineer</h3>
+          <p class="tl__org">Wheel.me, Detroit, USA</p>
+          <p class="tl__ch"><span class="mono">Challenge</span> Robot fleets meeting live automotive plants.</p>
+          <p>Led U.S. deployments as lead engineer for clients including Lear, Webasto, GM and Stellantis, from pilot planning to integration with plant infrastructure. Helped build a U.S. team of about 20 and specified mission behaviour in formal logic.</p>
+          <p class="tl__out"><span class="mono">Outcome</span> Pilots converted to commercial orders, including Stellantis</p>
+        </div>
+      </li>
+
+      <li class="tl" data-reveal>
+        <p class="tl__when mono">Sep 2023 – Mar 2025</p>
+        <div class="tl__card">
+          <h3>Robotics Engineer</h3>
+          <p class="tl__org">Wheel.me, Detroit, USA</p>
+          <p class="tl__ch"><span class="mono">Challenge</span> Contacts a 2D LiDAR missed, wrong firmware versions and late telemetry on robots in production.</p>
+          <p>Built the wheel-slip safety framework, a firmware reporting tool and CAN–ROS–MQTT telemetry middleware; contributed to autonomy-stack architecture.</p>
+          <p class="tl__out"><span class="mono">Outcome</span> GM safety-team approval · telemetry latency 70 s → 1–2 s</p>
+        </div>
+      </li>
+
+      <li class="tl" data-reveal>
+        <p class="tl__when mono">Apr 2025 – present</p>
+        <div class="tl__card">
+          <h3>Independent Researcher</h3>
+          <p class="tl__org">Robotics &amp; machine learning, Pune</p>
+          <p class="tl__ch"><span class="mono">Challenge</span> Doing research without a lab: simulation at scale, careful statistics and open results.</p>
+          <p>The rotor-fault recovery study, the hand-detection adapter, a ROS 2 DWA planner, a drone-traffic hackathon and a running-gait system used by 120 runners.</p>
+          <p class="tl__out"><span class="mono">Outcome</span> Two first-author manuscripts · a public results site with every flight replayable</p>
+        </div>
+      </li>
+
+      <li class="tl" data-reveal>
+        <p class="tl__when mono">Aug 2026 – present</p>
+        <div class="tl__card">
+          <h3>Research Software Engineer</h3>
+          <p class="tl__org">Dr. D. Y. Patil College of Physiotherapy, Pune</p>
+          <p>Software for a clinical study comparing VR and D-Wall gait assessment and rehabilitation in geriatric patients.</p>
+        </div>
+      </li>
+
+      <li class="tl tl--next" data-reveal>
+        <p class="tl__when mono">Next</p>
+        <div class="tl__card">
+          <h3>Robotics Research and RL roles</h3>
+          <p>Robotics and autonomy roles, research and reinforcement-learning roles, and R&amp;D contracts. Further on, a PhD in safe and secure robot autonomy: robots that detect and survive adversarial threats, with evidence that can inform technology policy.</p>
+          <a class="text-link" href="#contact">Talk to me about roles <svg><use href="#i-arrow"/></svg></a>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============================ SKILLS ============================ -->
+<section class="section section--band" id="skills">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="sec-label mono"><span>06</span> Skills</p>
+      <h2 class="sec-title">Toolkit, with receipts.</h2>
+      <p class="sec-lead">Every skill below comes with the project where I used it.</p>
+    </header>
+
+    <div class="skills">
+      <article class="skill" data-reveal>
+        <p class="skill__no mono">A</p>
+        <h3>Robotics &amp; autonomy</h3>
+        <ul class="chips"><li>ROS / ROS 2</li><li>Nav2</li><li>MoveIt</li><li>OMPL</li><li>PX4</li><li>Gazebo</li><li>SLAM &amp; localization</li><li>EKF sensor fusion</li><li>DWA local planning</li><li>CAN</li><li>MQTT</li><li>OptiTrack</li></ul>
+        <p class="skill__proof"><span class="mono">Used in</span> Wheel.me AMRs · rotor-fault study · DWA planner · ExoCam</p>
+      </article>
+      <article class="skill" data-reveal>
+        <p class="skill__no mono">B</p>
+        <h3>Learning &amp; control</h3>
+        <ul class="chips"><li>PPO · A2C</li><li>rsl_rl</li><li>Stable-Baselines3</li><li>Isaac Sim / Isaac Lab</li><li>PyBullet</li><li>AirSim</li><li>GRU / RNN ensembles</li><li>fault-tolerant control</li><li>UPPAAL</li></ul>
+        <p class="skill__proof"><span class="mono">Used in</span> rotor-fault recovery · propeller failure · visual navigation · CubeSat</p>
+      </article>
+      <article class="skill" data-reveal>
+        <p class="skill__no mono">C</p>
+        <h3>Perception &amp; vision</h3>
+        <ul class="chips"><li>PyTorch</li><li>TensorFlow</li><li>OpenCV</li><li>YOLO</li><li>ByteTrack</li><li>RTMPose</li><li>MediaPipe</li><li>CLIP</li><li>PCL · Open3D</li><li>multi-object tracking</li><li>stereo depth</li><li>georeferencing</li></ul>
+        <p class="skill__proof"><span class="mono">Used in</span> hand adapter · drone traffic · running gait · DRDO · KARI</p>
+      </article>
+      <article class="skill" data-reveal>
+        <p class="skill__no mono">D</p>
+        <h3>Research practice</h3>
+        <ul class="chips"><li>pre-registered evaluation</li><li>confidence intervals</li><li>Bonferroni correction</li><li>ablation &amp; sensitivity</li><li>sim-to-sim validation</li><li>reproducible pipelines</li><li>pytest</li><li>technical writing</li></ul>
+        <p class="skill__proof"><span class="mono">Used in</span> manuscripts [M1] and [M2] · neural IK report</p>
+      </article>
+      <article class="skill" data-reveal>
+        <p class="skill__no mono">E</p>
+        <h3>Software &amp; platforms</h3>
+        <ul class="chips"><li>Python</li><li>C++</li><li>C</li><li>Swift</li><li>JavaScript</li><li>MATLAB</li><li>SQL</li><li>FastAPI</li><li>Docker</li><li>AWS (Greengrass, EC2)</li><li>Linux · Git</li><li>CUDA</li><li>NVIDIA Jetson</li><li>Raspberry Pi</li></ul>
+        <p class="skill__proof"><span class="mono">Used in</span> gait system (Swift, FastAPI) · Wheel.me (C++) · DRDO (CUDA, Jetson)</p>
+      </article>
+      <article class="skill" data-reveal>
+        <p class="skill__no mono">F</p>
+        <h3>Sectors</h3>
+        <ul class="chips"><li>automotive manufacturing</li><li>aerospace &amp; space</li><li>defence</li><li>drones / UAVs</li><li>healthcare &amp; rehab</li><li>sports science</li><li>smart cities &amp; traffic</li><li>document AI</li></ul>
+        <p class="skill__proof"><span class="mono">Certified</span> Red Hat Certified System Administrator (RHCSA)</p>
+      </article>
+    </div>
+
+    <div class="matrix-wrap" data-reveal>
+      <p class="matrix__cap mono">FIG. 03 · Capability matrix · <span class="dot-key dot-key--core"></span> core <span class="dot-key dot-key--sup"></span> supporting</p>
+      <div class="matrix-scroll">
+        <table class="matrix">
+          <thead><tr><th scope="col">Project</th><th scope="col">RL &amp; control</th><th scope="col">Perception</th><th scope="col">Robot software</th><th scope="col">Simulation at scale</th><th scope="col">Evaluation &amp; stats</th><th scope="col">Hardware &amp; embedded</th><th scope="col">Field deployment</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Rotor-fault recovery</th><td><i class="c"></i></td><td></td><td><i class="c"></i></td><td><i class="c"></i></td><td><i class="c"></i></td><td></td><td></td></tr>
+            <tr><th scope="row">Hand-detection adapter</th><td></td><td><i class="c"></i></td><td></td><td></td><td><i class="c"></i></td><td></td><td></td></tr>
+            <tr><th scope="row">Wheel.me AMR safety</th><td></td><td><i class="s"></i></td><td><i class="c"></i></td><td></td><td><i class="s"></i></td><td><i class="c"></i></td><td><i class="c"></i></td></tr>
+            <tr><th scope="row">Drone traffic intelligence</th><td></td><td><i class="c"></i></td><td></td><td></td><td><i class="s"></i></td><td></td><td></td></tr>
+            <tr><th scope="row">Running-gait analysis</th><td></td><td><i class="c"></i></td><td></td><td></td><td><i class="s"></i></td><td><i class="c"></i></td><td><i class="c"></i></td></tr>
+            <tr><th scope="row">DWA local planner</th><td><i class="s"></i></td><td><i class="s"></i></td><td><i class="c"></i></td><td><i class="s"></i></td><td></td><td></td><td></td></tr>
+            <tr><th scope="row">Neural inverse kinematics</th><td><i class="s"></i></td><td></td><td></td><td></td><td><i class="c"></i></td><td></td><td></td></tr>
+            <tr><th scope="row">ExoCam CPS challenge</th><td><i class="s"></i></td><td><i class="s"></i></td><td><i class="c"></i></td><td></td><td></td><td><i class="c"></i></td><td><i class="s"></i></td></tr>
+            <tr><th scope="row">Satellite imagery (KARI)</th><td></td><td><i class="c"></i></td><td></td><td></td><td><i class="c"></i></td><td></td><td></td></tr>
+            <tr><th scope="row">Embedded tracking (DRDO)</th><td></td><td><i class="c"></i></td><td></td><td></td><td><i class="s"></i></td><td><i class="c"></i></td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__row"><div class="marquee__track"><span>ROS 2</span><span>PX4</span><span>Isaac Lab</span><span>Gazebo</span><span>PyTorch</span><span>C++</span><span>Python</span><span>YOLO</span><span>ByteTrack</span><span>RTMPose</span><span>CUDA</span><span>Jetson</span><span>Docker</span><span>AWS</span><span>Nav2</span><span>MoveIt</span><span>ROS 2</span><span>PX4</span><span>Isaac Lab</span><span>Gazebo</span><span>PyTorch</span><span>C++</span><span>Python</span><span>YOLO</span><span>ByteTrack</span><span>RTMPose</span><span>CUDA</span><span>Jetson</span><span>Docker</span><span>AWS</span><span>Nav2</span><span>MoveIt</span></div></div>
+    <div class="marquee__row marquee__row--rev"><div class="marquee__track"><span>PPO</span><span>GRU ensembles</span><span>EKF</span><span>SLAM</span><span>OpenCV</span><span>Open3D</span><span>AirSim</span><span>PyBullet</span><span>UPPAAL</span><span>FastAPI</span><span>Swift</span><span>MATLAB</span><span>OptiTrack</span><span>CAN · MQTT</span><span>pytest</span><span>PPO</span><span>GRU ensembles</span><span>EKF</span><span>SLAM</span><span>OpenCV</span><span>Open3D</span><span>AirSim</span><span>PyBullet</span><span>UPPAAL</span><span>FastAPI</span><span>Swift</span><span>MATLAB</span><span>OptiTrack</span><span>CAN · MQTT</span><span>pytest</span></div></div>
+  </div>
+</section>
+
+<!-- ============================ PUBLICATIONS ============================ -->
+<section class="section" id="publications">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="sec-label mono"><span>07</span> Publications</p>
+      <h2 class="sec-title">Papers, manuscripts &amp; reports.</h2>
+    </header>
+
+    <ol class="pubs">
+      <li class="pub" data-reveal>
+        <p class="pub__id mono">M1</p>
+        <div class="pub__body">
+          <p class="pub__type mono"><span class="badge badge--amber">Manuscript</span> In preparation · 2026</p>
+          <h3>Learned Mission-Level Recovery from Partial Rotor Faults: Trained in Isaac Lab, Judged with PX4 in the Loop</h3>
+          <p class="pub__auth"><b>D. S. Reddiyar</b></p>
+          <p class="pub__links"><a href="https://dee6600.github.io/aero-safe-rl-site/" target="_blank" rel="noopener">Results site <svg><use href="#i-ext"/></svg></a><a href="#rotor-faults">Summary</a><button type="button" class="cite" data-cite="D. S. Reddiyar, “Learned Mission-Level Recovery from Partial Rotor Faults: Trained in Isaac Lab, Judged with PX4 in the Loop,” manuscript in preparation, 2026.">Copy citation <svg><use href="#i-copy"/></svg></button></p>
+        </div>
+      </li>
+      <li class="pub" data-reveal>
+        <p class="pub__id mono">M2</p>
+        <div class="pub__body">
+          <p class="pub__type mono"><span class="badge badge--amber">Manuscript</span> Complete · arXiv submission pending · 2026</p>
+          <h3>A Post-Processing Adapter for Correcting False Positives and False Negatives in Egocentric Hand Detection</h3>
+          <p class="pub__auth"><b>D. S. Reddiyar</b></p>
+          <p class="pub__links"><a href="https://github.com/dee6600/Hands_Detection_Quality_Adapter" target="_blank" rel="noopener">Code <svg><use href="#i-ext"/></svg></a><a href="https://doi.org/10.5281/zenodo.23056146" target="_blank" rel="noopener">Dataset <svg><use href="#i-ext"/></svg></a><a href="#hand-adapter">Summary</a><button type="button" class="cite" data-cite="D. S. Reddiyar, “A Post-Processing Adapter for Correcting False Positives and False Negatives in Egocentric Hand Detection,” manuscript, 2026.">Copy citation <svg><use href="#i-copy"/></svg></button></p>
+        </div>
+      </li>
+      <li class="pub" data-reveal>
+        <p class="pub__id mono">J1</p>
+        <div class="pub__body">
+          <p class="pub__type mono"><span class="badge badge--blue">Journal article</span> IJARIIT · vol. 4, no. 3, pp. 204–213 · 2018</p>
+          <h3>Gait Analysis: Approaches and Applications</h3>
+          <p class="pub__auth">P. Shah, A. Gorle, <b>D. Reddiyar</b>, S. Pardeshi, S. Mane</p>
+          <p class="pub__links"><a href="https://www.ijariit.com/manuscript/gait-analysis-approaches-and-applications/" target="_blank" rel="noopener">Article <svg><use href="#i-ext"/></svg></a><button type="button" class="cite" data-cite="P. Shah, A. Gorle, D. Reddiyar, S. Pardeshi, S. Mane, “Gait Analysis: Approaches and Applications,” International Journal of Advance Research, Ideas and Innovations in Technology (IJARIIT), vol. 4, no. 3, pp. 204–213, 2018.">Copy citation <svg><use href="#i-copy"/></svg></button></p>
+        </div>
+      </li>
+      <li class="pub" data-reveal>
+        <p class="pub__id mono">R1</p>
+        <div class="pub__body">
+          <p class="pub__type mono"><span class="badge">Technical report</span> ASU · EEE 598 Reinforcement Learning · 2022</p>
+          <h3>Control of Mid-Flight Propeller-Deficient Multi-Rotor Using RL</h3>
+          <p class="pub__auth"><b>D. S. Reddiyar</b>, P. Wanjari, J. Sheth, R. S. Rayavarapu</p>
+          <p class="pub__links"><a href="https://drive.google.com/open?id=1LXC3T3C1n7q3QEFOCOteYquOJaPquCKc&amp;usp=drive_fs" target="_blank" rel="noopener">PDF <svg><use href="#i-ext"/></svg></a></p>
+        </div>
+      </li>
+      <li class="pub" data-reveal>
+        <p class="pub__id mono">R2</p>
+        <div class="pub__body">
+          <p class="pub__type mono"><span class="badge">Technical report</span> ASU · CSE 591 Perception in Robotics · 2022</p>
+          <h3>3D Visual Navigation with Reinforcement Learning</h3>
+          <p class="pub__auth">K. T. Kalaparty, <b>D. S. Reddiyar</b>, V. S. T. Chereddy, V. S. S. D. Akula, S. H. Gounda</p>
+          <p class="pub__links"><a href="https://drive.google.com/drive/folders/15q1_YL-Nb-oDUG-Im5nODzGwUq3lgnSU?usp=sharing" target="_blank" rel="noopener">PDF <svg><use href="#i-ext"/></svg></a></p>
+        </div>
+      </li>
+      <li class="pub" data-reveal>
+        <p class="pub__id mono">R3</p>
+        <div class="pub__body">
+          <p class="pub__type mono"><span class="badge">Technical report</span> Extends an ASU MAE 547 project (2021)</p>
+          <h3>Learning Inverse Kinematics by Imitating a Numerical Solver: Analysis and Improvements on Two 3-DOF Manipulators</h3>
+          <p class="pub__auth"><b>D. S. Reddiyar</b></p>
+          <p class="pub__links"><a href="https://drive.google.com/file/d/1xrg8bhQD8XQW4WfhedGOxwpQOjtixbgj/view?usp=sharing" target="_blank" rel="noopener">PDF <svg><use href="#i-ext"/></svg></a><a href="https://github.com/dee6600/NN-Ikine" target="_blank" rel="noopener">Code <svg><use href="#i-ext"/></svg></a></p>
+        </div>
+      </li>
+    </ol>
+
+    <div class="extras" data-reveal>
+      <div><h3 class="mono">Recognition</h3><ul><li>Team member, ASU Air Devils (AIAA Design/Build/Fly)</li><li>Finalist, TCS CodeVita, 2016 and 2017</li><li>Runner-up, e-Zest Megathon 2019: vision-based rescue with drones</li></ul></div>
+      <div><h3 class="mono">Courses &amp; certification</h3><ul><li>Understanding Research Methods, University of London</li><li>Deep Learning with TensorFlow 2.0</li><li>Machine Learning and Data Science A–Z</li><li>Red Hat Certified System Administrator (RHCSA)</li><li>Exercising Leadership: Foundational Principles (edX)</li><li>Triplebyte Certified</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ SERVICES ============================ -->
+<section class="section section--band" id="services">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="sec-label mono"><span>08</span> Services</p>
+      <h2 class="sec-title">Have a hard problem? I’ll take it from idea to a tested system.</h2>
+      <p class="sec-lead">I design the method, build the software, run the experiments, and hand over code, documentation and a clear report of what works and what doesn’t. One engineer across robotics, computer vision and machine learning, end to end.</p>
+    </header>
+
+    <div class="services">
+      <article class="svc" data-reveal><svg class="svc__ic" viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="16" width="28" height="18" rx="4"/><circle cx="17" cy="38" r="3"/><circle cx="31" cy="38" r="3"/><path d="M24 16V9M20 9h8"/></svg><h3>Robotics &amp; autonomy</h3><p>ROS 2 integration, navigation and localization, sensor fusion, CAN / MQTT telemetry, field deployment and safety validation.</p></article>
+      <article class="svc" data-reveal><svg class="svc__ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 14 34 34M34 14 14 34"/><circle cx="12" cy="12" r="6"/><circle cx="36" cy="12" r="6"/><circle cx="12" cy="36" r="6"/><circle cx="36" cy="36" r="6"/></svg><h3>Drones &amp; simulation</h3><p>PX4, Gazebo and Isaac Sim pipelines, fault injection and detection, RL controllers, large-scale simulation studies.</p></article>
+      <article class="svc" data-reveal><svg class="svc__ic" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="10" width="36" height="28" rx="3"/><rect x="14" y="17" width="12" height="12"/><path d="M30 20h6M30 26h4"/></svg><h3>Computer vision &amp; video</h3><p>Detection and tracking, pose estimation, drone-video analytics and georeferencing, embedded vision on NVIDIA Jetson.</p></article>
+      <article class="svc" data-reveal><svg class="svc__ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 38h32M12 38V26M20 38V18M28 38V22M36 38V12"/></svg><h3>Applied ML &amp; data science</h3><p>Deep-learning pipelines, dataset cleaning and QA, honest model evaluation, cloud deployment on AWS.</p></article>
+      <article class="svc" data-reveal><svg class="svc__ic" viewBox="0 0 48 48" aria-hidden="true"><circle cx="26" cy="9" r="4"/><path d="M24 14l-4 12 8 4-2 12M20 26l-8 6M28 18l8 4"/></svg><h3>Healthcare &amp; sports tech</h3><p>Markerless gait analysis, VR rehabilitation software, clinical-study tooling, multi-camera capture and calibration.</p></article>
+      <article class="svc" data-reveal><svg class="svc__ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M12 6h18l8 8v28H12z"/><path d="M30 6v8h8M18 24h14M18 30h14M18 36h8"/></svg><h3>Research support</h3><p>Experiment design and statistics, reproducible code and tests, technical reports and paper-ready results.</p></article>
+    </div>
+
+    <div class="engage" data-reveal>
+      <div><h3 class="mono">Engagements</h3><p>Feasibility studies, fixed-scope prototypes, milestone-based R&amp;D contracts and ongoing technical support.</p></div>
+      <div><h3 class="mono">Deliverables</h3><p>Working code with tests, documentation, a reproducible results package and a plain-language report, so your team can run and extend the work after handover.</p></div>
+      <div><h3 class="mono">Logistics</h3><p>Remote worldwide, or on-site in Pune and across India. Confidentiality agreements welcome.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ CONTACT ============================ -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="contact__grid">
+      <div data-reveal>
+        <p class="sec-label mono"><span>09</span> Contact</p>
+        <h2 class="contact__title">Let’s build something that holds up.</h2>
+        <p class="contact__lead">Robotics roles, research and RL roles, an R&amp;D project you want built and tested properly, or a PhD position.</p>
+        <div class="email">
+          <a class="email__link" href="mailto:dreddiyar@gmail.com"><svg><use href="#i-mail"/></svg>dreddiyar@gmail.com</a>
+          <button class="email__copy" type="button" data-copy="dreddiyar@gmail.com" aria-label="Copy email address"><svg><use href="#i-copy"/></svg><span>Copy</span></button>
+        </div>
+        <ul class="socials">
+          <li><a href="https://linkedin.com/in/durgeshreddiyar" target="_blank" rel="noopener"><svg><use href="#i-linkedin"/></svg>LinkedIn</a></li>
+          <li><a href="https://github.com/dee6600" target="_blank" rel="noopener"><svg><use href="#i-github"/></svg>GitHub</a></li>
+          <li><a href="https://dee6600.github.io/aero-safe-rl-site/" target="_blank" rel="noopener"><svg><use href="#i-ext"/></svg>Results site</a></li>
+        </ul>
+        <p class="clock mono"><span class="live-dot" aria-hidden="true"></span>Pune, India · <span class="clock__t">--:--:--</span> IST (UTC+5:30)</p>
+      </div>
+      <div class="docs" data-reveal>
+        <p class="docs__k mono">Download the version for you</p>
+        <a class="doc" href="assets/docs/Durgesh_Reddiyar_Research_CV.pdf" target="_blank" rel="noopener"><svg class="doc__ic"><use href="#i-doc"/></svg><span><b>Research CV</b><small>For professors and research labs</small></span><svg class="doc__dl"><use href="#i-down"/></svg></a>
+        <a class="doc" href="assets/docs/Durgesh_Reddiyar_CV_Robotics.pdf" target="_blank" rel="noopener"><svg class="doc__ic"><use href="#i-doc"/></svg><span><b>Industry CV</b><small>For robotics and autonomy teams</small></span><svg class="doc__dl"><use href="#i-down"/></svg></a>
+        <a class="doc" href="assets/docs/Durgesh_Reddiyar_CV.pdf" target="_blank" rel="noopener"><svg class="doc__ic"><use href="#i-doc"/></svg><span><b>General CV</b><small>Two pages covering all of my work</small></span><svg class="doc__dl"><use href="#i-down"/></svg></a>
+        <a class="doc" href="assets/docs/Durgesh_Reddiyar_Consulting_Profile.pdf" target="_blank" rel="noopener"><svg class="doc__ic"><use href="#i-doc"/></svg><span><b>Consulting profile</b><small>For clients and R&amp;D contracts</small></span><svg class="doc__dl"><use href="#i-down"/></svg></a>
       </div>
     </div>
   </div>
 </section>
+
 </main>
 
 <footer class="foot">
   <div class="wrap foot__inner mono">
     <span>© <span class="year">2026</span> Durgesh Sanjivkumar Reddiyar</span>
     <span>Pune, India · N 18.52° E 73.86°</span>
-    <a href="#main">Back to top ↑</a>
+    <a href="#top">Back to top ↑</a>
   </div>
 </footer>
 
+<dialog class="case" id="caseDialog" aria-labelledby="caseTitle">
+  <div class="case__inner">
+    <button class="case__close icon-btn" type="button" aria-label="Close case study"><svg><use href="#i-close"/></svg></button>
+    <div class="case__content"></div>
+  </div>
+</dialog>
 
-<script src="assets/js/main.js" defer></script>
+<script src="assets/js/main.js?v=2" defer></script>
 </body>
 </html>
