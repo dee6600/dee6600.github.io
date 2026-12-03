@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=2">
+<link rel="stylesheet" href="assets/css/style.css?v=5">
 <script>
   document.documentElement.classList.add('js');
   try { var t = localStorage.getItem('theme'); if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
@@ -957,23 +957,24 @@
               </g>
             </svg>
           </figure>
-
-          <figure class="video-card">
-            <video class="lazy-video" muted loop playsinline preload="none"
-              poster="https://dee6600.github.io/aero-safe-rl-site/media/isaac_wide_poster.jpg"
-              src="https://dee6600.github.io/aero-safe-rl-site/media/isaac_wide.mp4"
-              aria-label="Isaac Sim training: 64 drones flying at once, each with its own rotor fault"></video>
-            <figcaption class="mono">Isaac Sim · 64 drones at once, each with its own rotor fault from none to 70% · 4× speed</figcaption>
-          </figure>
-
-          <figure class="video-card">
-            <video class="lazy-video" muted loop playsinline preload="none"
-              poster="https://dee6600.github.io/aero-safe-rl-site/media/isaac_closeup_poster.jpg"
-              src="https://dee6600.github.io/aero-safe-rl-site/media/isaac_closeup.mp4"
-              aria-label="Isaac Sim close-up: one drone flying the trained policy"></video>
-            <figcaption class="mono">Isaac Sim close-up · one drone flying the trained policy · 4× speed</figcaption>
-          </figure>
         </div>
+      </div>
+
+      <div class="study__videos" data-reveal>
+        <figure class="video-card">
+          <video class="lazy-video" muted loop playsinline preload="none"
+            poster="https://dee6600.github.io/aero-safe-rl-site/media/isaac_wide_poster.jpg"
+            src="https://dee6600.github.io/aero-safe-rl-site/media/isaac_wide.mp4"
+            aria-label="Isaac Sim training: 64 drones flying at once, each with its own rotor fault"></video>
+          <figcaption class="mono">Isaac Sim · 64 drones at once, each with its own rotor fault from none to 70% · 4× speed</figcaption>
+        </figure>
+        <figure class="video-card">
+          <video class="lazy-video" muted loop playsinline preload="none"
+            poster="https://dee6600.github.io/aero-safe-rl-site/media/isaac_closeup_poster.jpg"
+            src="https://dee6600.github.io/aero-safe-rl-site/media/isaac_closeup.mp4"
+            aria-label="Isaac Sim close-up: one drone flying the trained policy"></video>
+          <figcaption class="mono">Isaac Sim close-up · one drone flying the trained policy · 4× speed</figcaption>
+        </figure>
       </div>
 
       <ul class="kpis">
@@ -984,6 +985,31 @@
         <li data-reveal><b>21% <small>vs</small> 1%</b><span>missions finished just below the hover limit</span></li>
         <li data-reveal><b>30 / 32</b><span>crash conditions where Isaac predictions fell inside PX4’s 95% interval</span></li>
       </ul>
+
+      <div class="study__charts" id="rotorCharts" data-reveal>
+        <figure class="rc">
+          <figcaption class="rc__head">
+            <span class="rc__fig mono">FIG. 03 · Real flights, 95% intervals</span>
+            <span class="rc__title">How flights ended, by how much thrust one rotor lost</span>
+            <span class="rc__toggle" role="group" aria-label="Outcome shown">
+              <button type="button" data-outcome="mission_success" aria-pressed="true">Finished</button>
+              <button type="button" data-outcome="crash" aria-pressed="false">Crashed</button>
+            </span>
+          </figcaption>
+          <ul class="rc-legend mono" aria-label="Conditions"></ul>
+          <div class="rc__plot" data-chart="outcomes"><p class="rc__wait mono">Loading the flight results…</p></div>
+          <p class="rc__note">Each dot is the share of PX4-in-the-loop flights, each bar its 95% interval. Hover a dot for the flight count. Rule-based means land as soon as the fault is detected. Past about 41% thrust lost no controller can stay level, so every approach comes down.</p>
+        </figure>
+        <figure class="rc">
+          <figcaption class="rc__head">
+            <span class="rc__fig mono">FIG. 04 · Pre-registered comparisons</span>
+            <span class="rc__title">Ten comparisons written down before the first flight</span>
+          </figcaption>
+          <div class="rc__rows" data-chart="comparisons"></div>
+          <p class="rc__note">Difference in percentage points, first approach minus second. A comparison holds when its whole 95% interval sits on one side of zero. The three that hold are all about finishing the mission. None of the crash comparisons holds.</p>
+        </figure>
+        <p class="rc__source mono">Source: aero-safe-rl <a href="https://dee6600.github.io/aero-safe-rl-site/#results" target="_blank" rel="noopener">results/m10/results.json</a>, copied unchanged.</p>
+      </div>
 
       <div class="study__links" data-reveal>
         <a class="btn btn--solid" href="https://dee6600.github.io/aero-safe-rl-site/" target="_blank" rel="noopener">Replay every flight in 3D <svg><use href="#i-ext"/></svg></a>
@@ -1484,6 +1510,7 @@
   </div>
 </dialog>
 
-<script src="assets/js/main.js?v=2" defer></script>
+<script src="assets/js/main.js?v=5" defer></script>
+<script src="assets/js/charts.js?v=5" defer></script>
 </body>
 </html>

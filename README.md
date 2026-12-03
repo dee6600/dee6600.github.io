@@ -4,7 +4,7 @@ Personal portfolio of **Durgesh Reddiyar**, robotics researcher and engineer: sa
 
 Live at **https://dee6600.github.io/** once published (see below).
 
-A static site with no build step: plain HTML, CSS and vanilla JavaScript.
+A static site with no build step: plain HTML, CSS and JavaScript. The only libraries are d3 and Observable Plot for the research charts, pinned in `assets/vendor/`.
 
 ## What's on the page
 
@@ -65,6 +65,7 @@ Then open http://localhost:4173.
 - **Content:** all of it is in `index.html`. Each project is an `<article class="card">` in the `#work` section with a matching `<template id="case-…">` holding its case study. `data-tags` on a card sets which filters it appears under: `robotics aerial vision ml industry health space`. To add one, copy an existing card and template and give both a new `case-…` id.
 - **Styles:** `assets/css/style.css`. Colour tokens are at the top (`:root` for light, `:root[data-theme="dark"]` for dark), then one block per section.
 - **Behaviour:** `assets/js/main.js` runs the animations and interactions. The rotating hero phrases are in the `phrases` array.
+- **Research charts:** `assets/js/charts.js` draws FIG. 03 and FIG. 04 with Observable Plot from `assets/data/rotor-results.json`, a subset of the published aero-safe-rl results copied unchanged. Plot and d3 load only when the research section comes near.
 
 Other files:
 
@@ -75,6 +76,7 @@ Other files:
 ## Third-party content
 
 - Fonts come from Google Fonts.
+- d3 and Observable Plot are served from `assets/vendor/`. Versions and licences are in `assets/vendor/LICENSES.md`.
 - The Isaac Sim videos in the research section are served from the `aero-safe-rl-site` GitHub Pages site.
 - YouTube videos in the DWA case study load only when the visitor presses play, through `youtube-nocookie.com`. Until then only the thumbnail is fetched from `i.ytimg.com`.
 

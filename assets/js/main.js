@@ -1,4 +1,5 @@
-/* Durgesh Reddiyar · portfolio interactions. No dependencies. */
+/* Durgesh Reddiyar · portfolio interactions. Core behaviour, no dependencies.
+   charts.js adds the research charts on top. */
 (() => {
   'use strict';
 
@@ -41,6 +42,7 @@
       store.set('theme', next);
       labelTheme();
       readColors();
+      window.dispatchEvent(new CustomEvent('themechange', { detail: next }));
     });
   }
 
@@ -429,7 +431,6 @@
   });
 
   /* ---------- One-shot drawings ---------- */
-  onceVisible($$('.trace'), (el) => el.classList.add('is-in'), { threshold: 0.35 });
   $$('.matrix i').forEach((el, i) => el.style.setProperty('--d', i));
 
   /* ---------- Timeline progress ---------- */
