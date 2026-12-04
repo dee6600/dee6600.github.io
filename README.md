@@ -69,7 +69,7 @@ Then open http://localhost:4173.
 
 Other files:
 
-- `assets/docs/`: the downloadable CVs (General, Robotics, Research) and the Consulting Profile. Replace a file with a newer PDF of the same name to update it.
+- `assets/docs/`: the downloadable CVs (General, Robotics, Research), the Consulting Profile, and the gait technical report (`Reddiyar_Gait_Field_Pipeline_2026.pdf`, built from `gait-workshop/docs/paper`). Replace a file with a newer PDF of the same name to update it.
 - `assets/media/`: project videos (MP4 with JPG posters) and figures (WebP), about 4 MB in all.
 - `assets/img/og-card.png`: the preview image LinkedIn, Slack and WhatsApp show when the link is shared.
 

@@ -222,7 +222,7 @@
         <li><b>818,000</b> detections georeferenced at 6.1 m median error</li>
         <li><b>70 s → 1–2 s</b> robot telemetry latency</li>
         <li><b>211</b> tests reproduce 122 paper values</li>
-        <li><b>120</b> runners through a gait system built in a week</li>
+        <li><b>115</b> runners, a gait report about 2 min after each run, fully offline</li>
       </ul>
       <ul aria-hidden="true">
         <li><b>9,054</b> pre-registered PX4 flights</li>
@@ -233,7 +233,7 @@
         <li><b>818,000</b> detections georeferenced at 6.1 m median error</li>
         <li><b>70 s → 1–2 s</b> robot telemetry latency</li>
         <li><b>211</b> tests reproduce 122 paper values</li>
-        <li><b>120</b> runners through a gait system built in a week</li>
+        <li><b>115</b> runners, a gait report about 2 min after each run, fully offline</li>
       </ul>
     </div>
   </div>
@@ -309,7 +309,7 @@
       <li data-reveal><b class="count" data-to="85786">85,786</b><span>video frames cleaned by my detection adapter</span></li>
       <li data-reveal><b><span class="count" data-to="818">818</span>K</b><span>detections georeferenced from 4K drone video</span></li>
       <li data-reveal><b><span class="count" data-to="70">70</span> s</b><span>of telemetry lag on factory robots, cut to 1–2 s</span></li>
-      <li data-reveal><b class="count" data-to="6">6</b><span>manuscripts, papers &amp; technical reports</span></li>
+      <li data-reveal><b class="count" data-to="7">7</b><span>manuscripts, papers &amp; technical reports</span></li>
     </ul>
 
     <div class="clients" data-reveal>
@@ -438,36 +438,43 @@
       <article class="card" data-tags="vision health" data-reveal>
         <div class="card__media card__media--photo"><img src="assets/media/gait-report-top.webp" alt="Top of a running form report: cadence, ground contact, foot strike, vertical bounce" loading="lazy" decoding="async" width="1270" height="714"></div>
         <div class="card__body">
-          <p class="card__meta mono">Natural Running Workshop, Shegaon · Oct 2026</p>
+          <p class="card__meta mono">Natural Running Workshop, Shegaon · Oct 2026 · technical report</p>
           <h3 class="card__title">Markerless running-gait analysis</h3>
-          <p class="card__text">An offline multi-phone system, built in a week with physiotherapists, that gave each runner a printed gait report.</p>
-          <p class="card__result"><span class="mono">Outcome</span> 120 runners in two days · about 3 min per runner</p>
+          <p class="card__text">A hands-free, offline system, built in a week with physiotherapists: two iPhones film at 240 fps, a laptop tracks the runner with RTMPose and prints a two-page gait report.</p>
+          <p class="card__result"><span class="mono">Outcome</span> 115 runners in two days · report about 2 min after each run · 0 clips lost</p>
           <ul class="tags"><li>Swift</li><li>FastAPI</li><li>RTMPose</li><li>SQLite</li></ul>
           <button class="card__open" type="button" data-case="case-gait">Read case study <svg><use href="#i-arrow"/></svg></button>
         </div>
         <template id="case-gait">
-          <p class="kicker mono">Natural Running Workshop, Shegaon · 30–31 Oct 2026 · built with physiotherapists</p>
-          <h3>Markerless running-gait analysis for 120 runners</h3>
-          <figure class="case__fig"><img src="assets/media/gait-report-top.webp" alt="Top of a running form report" loading="lazy" decoding="async" width="1270" height="714"><figcaption class="mono">From my own test run on 10 October 2026. Workshop participants’ reports stay private.</figcaption></figure>
+          <p class="kicker mono">Natural Running Workshop, Shegaon · 30–31 Oct 2026 · built with physiotherapists · technical report</p>
+          <h3>Markerless running-gait analysis for 115 runners</h3>
+          <figure class="case__fig is-wide"><img src="assets/media/gait-architecture.webp" alt="System architecture: iPhones send clips to a camera hub and upload API on an offline laptop; a SQLite store feeds two workers and a delivery step that prints, uploads for a QR link and e-mails" loading="lazy" decoding="async" width="1800" height="555"><figcaption class="mono">System architecture, from the technical report. Everything runs on one laptop; only the QR-link upload needs the internet.</figcaption></figure>
           <div class="case__grid">
-            <section><h4 class="mono">Challenge</h4><p>An outdoor running workshop with 120 runners, in the heat, with no motion-capture lab. Each runner needed a gait assessment they could take home, fast enough to keep the queue moving, from a system that ran fully offline. I had one week to build it.</p></section>
+            <section><h4 class="mono">Challenge</h4><p>An outdoor running workshop with more than a hundred runners, on a car park, with one operator, no motion-capture lab and no reliable internet. Each runner needed a personal gait report soon after their run, fast enough that no backlog built up over the day. I had one week to build it.</p><p>The design goals: hands-free between Done and review, a report within about 5 minutes of each run, zero lost recordings, and offline first.</p></section>
             <section><h4 class="mono">Approach</h4><ul>
-              <li>Two iPhones film each run at 240 fps (1080p), side and front or back. A Swift app starts and syncs the takes from a laptop hub (FastAPI).</li>
-              <li>A SQLite job queue with parallel workers processes earlier runs while new runners are filmed.</li>
-              <li>RTMPose-m keypoints (Halpe-26 skeleton, with heel and toe points) on the tracked runner’s crop, plus foot-strike and toe-off detection, give cadence, ground-contact time, overstride, knee angles, pelvic drop and arm swing. ONNX Runtime with CoreML runs it on the Mac GPU in batches of 16, about 2 ms per frame.</li>
-              <li>Choosing the model: MediaPipe was the planned first backend, but its latest release aborted on Apple-silicon Macs, and it dropped a leg or lost the runner in back views. On real running clips RTMPose kept heel and toe on the shoes through every pass, even on a blurred camera.</li>
-              <li>Each runner gets a printed report, a QR code for a phone copy, and an email.</li>
+              <li><strong>Capture.</strong> Two iPhones (a third is optional) film each run overground at 1080p and 240 fps: one from the side, one from the end of the lane. A Swift app takes commands from a laptop hub over WebSocket and uploads each clip over HTTP with a SHA-256 check. Nobody touches the phones after setup; the operator chooses the runner, presses Start and Done, and approves the report.</li>
+              <li><strong>Pipeline.</strong> A SQLite job queue with two worker processes runs quick check, pose, analysis and report while the next runner records. The runner’s state is derived from the jobs, not stored, which removed a whole class of stuck-pipeline bugs.</li>
+              <li><strong>Calibration in the field.</strong> A 2 m bar sets the scale, the phone’s gravity sensor corrects roll, red discs on the ground mark the capture zone for the end camera, and each clip’s sharpness is checked against the calibration take.</li>
+              <li><strong>Two-pass tracking.</strong> A keyframe scan finds the runner and ignores spectators and parked cars, then pose runs only on the runner’s windows, about a third of each clip. A colour check on the runner’s clothes keeps bystanders out.</li>
+              <li><strong>Pose and metrics.</strong> RTMPose-m (Halpe-26, with heel and toe points) runs through ONNX Runtime with CoreML on the Mac GPU in batches of 16. Foot strike and toe-off give 14 sagittal- and frontal-plane metrics, including cadence, ground contact, overstride, knee flexion, trunk lean, pelvic drop and vertical oscillation.</li>
+              <li><strong>Choosing the model.</strong> MediaPipe was the planned first backend, but its latest release aborted on Apple-silicon Macs, and it dropped a leg or lost the runner in rear views. RTMPose held the rear view and partly out-of-frame runners.</li>
+              <li><strong>Delivery.</strong> A two-page report is built in about 3 seconds, printed on approval, and shared by QR link and e-mail.</li>
             </ul></section>
             <section><h4 class="mono">Outcome</h4><ul>
-              <li><strong>120 runners</strong> processed over the two-day workshop.</li>
-              <li>About <strong>3 minutes per runner</strong> on average, fully offline, with capacity well above 120.</li>
+              <li><strong>115 participants</strong> over two days. All <strong>232 clips</strong> arrived intact, with <strong>zero dropped frames</strong>.</li>
+              <li>Median time from Done to a finished report: <strong>116 s</strong> on Day 1 (98% within 5 minutes) and <strong>79 s</strong> on Day 2, while recording ran at 1.7 minutes per runner, more than twice the planned pace.</li>
+              <li>Cadence from the side and end cameras, measured by independent methods, agreed with a bias of <strong>−1.1 steps/min</strong> across 97 runners.</li>
+              <li>On a synthetic runner with exact ground truth and realistic keypoint noise, <strong>98.3%</strong> of foot strikes and <strong>97.4%</strong> of toe-offs fell within ±2 frames (±8.3 ms).</li>
+              <li>In a simulated workshop, two workers kept up with a runner every 0.7 minutes, about 5 times the planned pace.</li>
             </ul></section>
-            <section><h4 class="mono">Why it matters</h4><p>The whole product, end to end: capture hardware, app, job queue, computer vision, metrics, and a report a runner with no technical background can read. Built with physiotherapists and around their questions.</p></section>
-            <section><h4 class="mono">Next</h4><p>A comparison study against a D-Wall gait analysis system, with results intended for publication.</p></section>
+            <section><h4 class="mono">What went wrong</h4><p>On Day 1 the calibration bar moved during the calibration take, so the system rightly rejected it. Without a scale, the side camera guessed the runner’s size from everyone moving, and on 33 of 95 takes a group standing behind the lane outweighed the runner. Those takes were blocked rather than reported wrong. The fix, picking the person who crosses most of the picture, was correct on every Day 1 clip; all 33 were reprocessed from the stored clips and every participant received a report.</p></section>
+            <section><h4 class="mono">Limits</h4><p>Measurements are 2D projections. Field timing of foot events was checked by eye on one runner, not against a reference system, and real forefoot running has not been verified. Overstride rises with speed, so it should be compared at matched pace. The report is an educational running-form assessment, not a clinical diagnosis.</p></section>
+            <section><h4 class="mono">Why it matters</h4><p>The whole product, end to end: capture app, camera protocol, job queue, computer vision, metrics, and a report a runner with no technical background can read. Built with physiotherapists and around their questions, and written up as a technical report with the failures included.</p></section>
+            <section><h4 class="mono">Next</h4><p>Hand-labelled field validation against a reference system, including a comparison with a D-Wall gait analysis system; a hard stop on failed calibration; overstride normalised for speed; a third camera for more rear-view passes.</p></section>
           </div>
-          <div class="case__gallery"><figure class="case__fig"><img src="assets/media/gait-report-p1.webp" alt="Running form report, page 1" loading="lazy" decoding="async" width="1270" height="1736"><figcaption class="mono">Report page 1: headline numbers and key moments</figcaption></figure><figure class="case__fig"><img src="assets/media/gait-report-p2.webp" alt="Running form report, page 2" loading="lazy" decoding="async" width="1270" height="1730"><figcaption class="mono">Report page 2: what to work on, drills, how it was measured</figcaption></figure></div>
-          <div class="case__foot"><ul class="tags"><li>Swift</li><li>FastAPI</li><li>SQLite</li><li>RTMPose</li><li>ONNX Runtime · CoreML</li><li>multi-camera capture</li><li>signal processing</li></ul>
-          <p class="case__links"><span class="muted">Code available on request</span></p></div>
+          <div class="case__gallery"><figure class="case__fig"><img src="assets/media/gait-lane.webp" alt="Top view of the lane: side camera A 5 to 7 m from the running line, end camera B at +8 m, optional camera C at −8 m, capture zone from −3 to +3 m marked by red discs" loading="lazy" decoding="async" width="1100" height="566"><figcaption class="mono">Lane layout: side camera A, end camera B, red discs at the zone corners</figcaption></figure><figure class="case__fig"><img src="assets/media/gait-latency.webp" alt="Chart of time from Done to finished report on both workshop days, and median worker time per job" loading="lazy" decoding="async" width="1400" height="720"><figcaption class="mono">Done to report on both days, and worker time per job</figcaption></figure><figure class="case__fig"><img src="assets/media/gait-cadence.webp" alt="Bland-Altman plot of side-camera against end-camera cadence for 97 runners" loading="lazy" decoding="async" width="1400" height="880"><figcaption class="mono">Side vs end camera cadence: bias −1.1 steps/min</figcaption></figure><figure class="case__fig"><img src="assets/media/gait-cohort.webp" alt="Distributions of cadence, ground contact time, knee flexion and trunk lean across the 115 participants" loading="lazy" decoding="async" width="1400" height="1080"><figcaption class="mono">Cohort distributions, aggregate only</figcaption></figure><figure class="case__fig"><img src="assets/media/gait-report-p1.webp" alt="Running form report, page 1" loading="lazy" decoding="async" width="1270" height="1736"><figcaption class="mono">Report page 1 (my own test run): headline numbers and key moments</figcaption></figure><figure class="case__fig"><img src="assets/media/gait-report-p2.webp" alt="Running form report, page 2" loading="lazy" decoding="async" width="1270" height="1730"><figcaption class="mono">Report page 2: what to work on, drills, how it was measured</figcaption></figure></div>
+          <div class="case__foot"><ul class="tags"><li>Swift</li><li>FastAPI</li><li>SQLite</li><li>RTMPose</li><li>ONNX Runtime · CoreML</li><li>multi-camera capture</li><li>signal processing</li><li>field deployment</li></ul>
+          <p class="case__links"><a href="assets/docs/Reddiyar_Gait_Field_Pipeline_2026.pdf" target="_blank" rel="noopener">Technical report (PDF) <svg><use href="#i-ext"/></svg></a><span class="muted">Code available on request</span></p></div>
         </template>
       </article>
 
@@ -1160,9 +1167,9 @@
         <p class="note__no mono">Entry 09 · Gait Workshop, Shegaon</p>
         <h3>One week to build, two days in the field</h3>
         <dl>
-          <div><dt class="mono">Observed</dt><dd>120 runners at an outdoor workshop in the heat, and a system that had to run fully offline. The planned pose model, MediaPipe, aborted on Apple-silicon Macs in its latest release and lost legs in back views.</dd></div>
-          <div><dt class="mono">Fix</dt><dd>Compared models on real running clips and switched to RTMPose-m (Halpe-26, with heel and toe points) on the runner’s crop, batched on the Mac GPU. Every run is queued so parallel workers process earlier runners while new ones are filmed.</dd></div>
-          <div class="note__out"><dt class="mono">Result</dt><dd>Heel and toe stayed on the shoes through every pass; all 120 runners processed, about 3 minutes per runner on average.</dd></div>
+          <div><dt class="mono">Observed</dt><dd>115 runners at an outdoor workshop, one operator, and a system that had to run fully offline. The planned pose model, MediaPipe, aborted on Apple-silicon Macs in its latest release and lost legs in rear views. On Day 1 the calibration bar moved, and 33 takes lost the runner to a group standing behind the lane.</dd></div>
+          <div><dt class="mono">Fix</dt><dd>Compared models on real running clips and switched to RTMPose-m (Halpe-26, with heel and toe points) on the runner’s crop, batched on the Mac GPU. Every run is queued so two workers process earlier runners while new ones are filmed. Without a scale, the tracker now picks the person who crosses most of the picture, and the 33 takes were reprocessed from the stored clips.</dd></div>
+          <div class="note__out"><dt class="mono">Result</dt><dd>All 232 clips arrived with zero dropped frames; median 116 s from Done to report on Day 1 and 79 s on Day 2; every participant got a report. Written up in a <a href="assets/docs/Reddiyar_Gait_Field_Pipeline_2026.pdf" target="_blank" rel="noopener">technical report</a>.</dd></div>
         </dl>
       </article>
     </div>
@@ -1263,7 +1270,7 @@
           <h3>Independent Researcher</h3>
           <p class="tl__org">Robotics &amp; machine learning, Pune</p>
           <p class="tl__ch"><span class="mono">Challenge</span> Doing research without a lab: simulation at scale, careful statistics and open results.</p>
-          <p>The rotor-fault recovery study, the hand-detection adapter, a ROS 2 DWA planner, a drone-traffic hackathon and a running-gait system used by 120 runners.</p>
+          <p>The rotor-fault recovery study, the hand-detection adapter, a ROS 2 DWA planner, a drone-traffic hackathon and a running-gait system used by 115 runners at a workshop, written up as a technical report.</p>
           <p class="tl__out"><span class="mono">Outcome</span> Two first-author manuscripts · a public results site with every flight replayable</p>
         </div>
       </li>
@@ -1404,6 +1411,15 @@
       <li class="pub" data-reveal>
         <p class="pub__id mono">R1</p>
         <div class="pub__body">
+          <p class="pub__type mono"><span class="badge">Technical report</span> Natural Running Workshop · December 2026</p>
+          <h3>A Hands-Free, Offline Pipeline for Field Running Gait Analysis from Multi-View 240 fps Smartphone Video</h3>
+          <p class="pub__auth"><b>D. S. Reddiyar</b></p>
+          <p class="pub__links"><a href="assets/docs/Reddiyar_Gait_Field_Pipeline_2026.pdf" target="_blank" rel="noopener">PDF <svg><use href="#i-ext"/></svg></a><a href="#case-gait">Summary</a><button type="button" class="cite" data-cite="D. S. Reddiyar, “A Hands-Free, Offline Pipeline for Field Running Gait Analysis from Multi-View 240 fps Smartphone Video,” technical report, Natural Running Workshop, Dec. 2026.">Copy citation <svg><use href="#i-copy"/></svg></button></p>
+        </div>
+      </li>
+      <li class="pub" data-reveal>
+        <p class="pub__id mono">R2</p>
+        <div class="pub__body">
           <p class="pub__type mono"><span class="badge">Technical report</span> ASU · EEE 598 Reinforcement Learning · 2022</p>
           <h3>Control of Mid-Flight Propeller-Deficient Multi-Rotor Using RL</h3>
           <p class="pub__auth"><b>D. S. Reddiyar</b>, P. Wanjari, J. Sheth, R. S. Rayavarapu</p>
@@ -1411,7 +1427,7 @@
         </div>
       </li>
       <li class="pub" data-reveal>
-        <p class="pub__id mono">R2</p>
+        <p class="pub__id mono">R3</p>
         <div class="pub__body">
           <p class="pub__type mono"><span class="badge">Technical report</span> ASU · CSE 591 Perception in Robotics · 2022</p>
           <h3>3D Visual Navigation with Reinforcement Learning</h3>
@@ -1420,7 +1436,7 @@
         </div>
       </li>
       <li class="pub" data-reveal>
-        <p class="pub__id mono">R3</p>
+        <p class="pub__id mono">R4</p>
         <div class="pub__body">
           <p class="pub__type mono"><span class="badge">Technical report</span> Extends an ASU MAE 547 project (2021)</p>
           <h3>Learning Inverse Kinematics by Imitating a Numerical Solver: Analysis and Improvements on Two 3-DOF Manipulators</h3>
@@ -1451,7 +1467,7 @@
       <article class="svc" data-reveal><svg class="svc__ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 14 34 34M34 14 14 34"/><circle cx="12" cy="12" r="6"/><circle cx="36" cy="12" r="6"/><circle cx="12" cy="36" r="6"/><circle cx="36" cy="36" r="6"/></svg><h3>Drones &amp; simulation</h3><p>PX4, Gazebo and Isaac Sim pipelines, fault injection and detection, RL controllers, large-scale simulation studies.</p></article>
       <article class="svc" data-reveal><svg class="svc__ic" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="10" width="36" height="28" rx="3"/><rect x="14" y="17" width="12" height="12"/><path d="M30 20h6M30 26h4"/></svg><h3>Computer vision &amp; video</h3><p>Detection and tracking, pose estimation, drone-video analytics and georeferencing, embedded vision on NVIDIA Jetson.</p></article>
       <article class="svc" data-reveal><svg class="svc__ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 38h32M12 38V26M20 38V18M28 38V22M36 38V12"/></svg><h3>Applied ML &amp; data science</h3><p>Deep-learning pipelines, dataset cleaning and QA, honest model evaluation, cloud deployment on AWS.</p></article>
-      <article class="svc" data-reveal><svg class="svc__ic" viewBox="0 0 48 48" aria-hidden="true"><circle cx="26" cy="9" r="4"/><path d="M24 14l-4 12 8 4-2 12M20 26l-8 6M28 18l8 4"/></svg><h3>Healthcare &amp; sports tech</h3><p>Markerless gait analysis, VR rehabilitation software, clinical-study tooling, multi-camera capture and calibration.</p></article>
+      <article class="svc" data-reveal><svg class="svc__ic" viewBox="0 0 48 48" aria-hidden="true"><circle cx="26" cy="9" r="4"/><path d="M24 14l-4 12 8 4-2 12M20 26l-8 6M28 18l8 4"/></svg><h3>Healthcare &amp; sports tech</h3><p>Markerless gait analysis that runs offline at events (115 runners, a report about 2 min after each run), VR rehabilitation software, clinical-study tooling, multi-camera capture and calibration.</p></article>
       <article class="svc" data-reveal><svg class="svc__ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M12 6h18l8 8v28H12z"/><path d="M30 6v8h8M18 24h14M18 30h14M18 36h8"/></svg><h3>Research support</h3><p>Experiment design and statistics, reproducible code and tests, technical reports and paper-ready results.</p></article>
     </div>
 
