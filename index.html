@@ -314,7 +314,7 @@
 
     <div class="clients" data-reveal>
       <p class="clients__k mono">Deployed for</p>
-      <ul><li>General Motors</li><li>Stellantis</li><li>Lear</li><li>Webasto</li></ul>
+      <ul><li>General Motors</li><li>Stellantis</li><li>Lear</li><li>Webasto</li><li>Other Tier 1s &amp; OEMs</li></ul>
       <p class="clients__k mono">Client work for</p>
       <ul><li>Korea Aerospace Research Institute<small>satellite imagery · 92% IoU</small></li><li>Docbyte, Belgium<small>handwritten forms · 98%</small></li><li>DRDO, India<small>embedded vision · 25 FPS</small></li></ul>
     </div>
@@ -379,9 +379,12 @@
           <div class="case__grid">
             <section><h4 class="mono">Challenge</h4><p>Autonomous mobile robots moving material inside working automotive plants, next to people. Lab-ready robots met real floors and real traffic: a 2D LiDAR that could miss an overhanging structure while reversing, edge cases nobody had specified, firmware versions reported wrong, and telemetry that arrived up to about 70 seconds late.</p></section>
             <section><h4 class="mono">Approach</h4><ul>
-              <li>Led U.S. deployment operations as lead engineer for clients including Lear, Webasto, GM and Stellantis: planned pilot and commercial deployments and their integration with plant infrastructure, and helped build a U.S. team of about 20.</li>
-              <li>Documented the edge cases and failure modes that shaped navigation and deployment, and designed mission-level behaviour (mission planning, charging, navigation constraints, safety policies, human–robot interaction) specified in formal logic.</li>
-              <li>Built a wheel-slip safety framework that compares LiDAR localization with wheel odometry and stops the motors when they disagree, and led its edge-case verification.</li>
+              <li>Led U.S. deployment operations as lead engineer at General Motors, Stellantis, Webasto, Lear and other Tier 1 suppliers and OEMs: planned pilot and commercial deployments and their integration with plant infrastructure, and helped build a U.S. team of about 20.</li>
+              <li>Worked directly with client teams and their engineers and with Wheel.me’s R&amp;D in Norway. It was like starting a small startup office in the USA within Wheel.me, keeping several time zones in step and meeting the expectations of clients who weren’t technical.</li>
+              <li>Mapped plants with visual SLAM in RTAB-Map, using AprilTags to help it, then planned missions and designed their logic for inventory management, resource allocation and charging stations.</li>
+              <li>Wrote the SOPs for deployments and debugged robots in the field across computer vision, electrical, electronic and mechanical problems.</li>
+              <li>Documented the edge cases and failure modes that shaped navigation and deployment, reported technical feedback, challenges and ideas to R&amp;D, and designed mission-level behaviour (mission planning, charging, navigation constraints, safety policies, human–robot interaction) specified in formal logic.</li>
+              <li>Built a wheel-slip safety framework that compares LiDAR odometry with wheel odometry and stops the motors when they disagree, and led its edge-case verification.</li>
               <li>Built two tools on a CAN–ROS–MQTT design: a CAN-bus firmware reporting tool robust to asynchronous subsystem start-up, and reusable telemetry middleware.</li>
               <li>Supported AWS Greengrass fleet management and health monitoring across cloud and on-premise sites; contributed to autonomy-stack architecture in C++ and Python.</li>
             </ul></section>
@@ -389,11 +392,11 @@
               <li>Wheel-slip framework approved by the <strong>General Motors safety team</strong>.</li>
               <li>Many pilots converted to <strong>commercial orders</strong> and grew to more missions; the Stellantis pilot is one.</li>
               <li>End-to-end telemetry latency from up to about 70 seconds to <strong>1–2 seconds</strong>; firmware version mismatches fixed. Robot debugging and updates got much faster.</li>
-              <li>Field failure modes turned into navigation, perception and reliability improvements.</li>
+              <li>Field failure modes, feedback and ideas turned into navigation, perception and reliability improvements, and fed product development.</li>
             </ul></section>
             <section><h4 class="mono">Why it matters</h4><p>I’ve taken a perception and fusion feature from prototype to a customer safety sign-off, on robots working next to people in production. This field work is also where my interest in failure-aware autonomy comes from.</p></section>
           </div>
-          <div class="case__foot"><ul class="tags"><li>C++</li><li>Python</li><li>ROS</li><li>LiDAR localization</li><li>sensor fusion</li><li>CAN</li><li>MQTT</li><li>AWS Greengrass</li><li>formal specification</li></ul>
+          <div class="case__foot"><ul class="tags"><li>C++</li><li>Python</li><li>ROS</li><li>visual SLAM (RTAB-Map)</li><li>AprilTags</li><li>LiDAR odometry</li><li>sensor fusion</li><li>CAN</li><li>MQTT</li><li>AWS Greengrass</li><li>formal specification</li></ul>
           <p class="case__links"><a href="https://wheel.me" target="_blank" rel="noopener">wheel.me <svg><use href="#i-ext"/></svg></a></p></div>
         </template>
       </article>
@@ -1128,7 +1131,7 @@
         <h3>What a 2D LiDAR can’t see while reversing</h3>
         <dl>
           <div><dt class="mono">Observed</dt><dd>A reversing robot could make contact with an overhanging structure, such as a tugger’s overhang, that its 2D LiDAR missed, and it did not stop after contact.</dd></div>
-          <div><dt class="mono">Fix</dt><dd>A wheel-slip framework that compares LiDAR localization with wheel odometry and stops the motors when they disagree. I led its edge-case verification.</dd></div>
+          <div><dt class="mono">Fix</dt><dd>A wheel-slip framework that compares LiDAR odometry with wheel odometry and stops the motors when they disagree. I led its edge-case verification.</dd></div>
           <div class="note__out"><dt class="mono">Result</dt><dd>Approved by the General Motors safety team, on robots working next to people.</dd></div>
         </dl>
       </article>
@@ -1248,7 +1251,7 @@
           <h3>Robotics Deployment Engineer</h3>
           <p class="tl__org">Wheel.me, Detroit, USA</p>
           <p class="tl__ch"><span class="mono">Challenge</span> Robot fleets meeting live automotive plants.</p>
-          <p>Led U.S. deployments as lead engineer for clients including Lear, Webasto, GM and Stellantis, from pilot planning to integration with plant infrastructure. Helped build a U.S. team of about 20 and specified mission behaviour in formal logic.</p>
+          <p>Led U.S. deployments as lead engineer at General Motors, Stellantis, Webasto, Lear and other Tier 1 suppliers and OEMs, from pilot planning to integration with plant infrastructure. Worked with clients, their engineers and R&amp;D in Norway; mapped plants with RTAB-Map visual SLAM and AprilTags, planned missions, wrote SOPs and helped build a U.S. team of about 20. Like starting a small startup office in the USA.</p>
           <p class="tl__out"><span class="mono">Outcome</span> Pilots converted to commercial orders, including Stellantis</p>
         </div>
       </li>
@@ -1309,7 +1312,7 @@
       <article class="skill" data-reveal>
         <p class="skill__no mono">A</p>
         <h3>Robotics &amp; autonomy</h3>
-        <ul class="chips"><li>ROS / ROS 2</li><li>Nav2</li><li>MoveIt</li><li>OMPL</li><li>PX4</li><li>Gazebo</li><li>SLAM &amp; localization</li><li>EKF sensor fusion</li><li>DWA local planning</li><li>CAN</li><li>MQTT</li><li>OptiTrack</li></ul>
+        <ul class="chips"><li>ROS / ROS 2</li><li>Nav2</li><li>MoveIt</li><li>OMPL</li><li>PX4</li><li>Gazebo</li><li>SLAM &amp; localization</li><li>RTAB-Map · AprilTags</li><li>EKF sensor fusion</li><li>DWA local planning</li><li>CAN</li><li>MQTT</li><li>OptiTrack</li></ul>
         <p class="skill__proof"><span class="mono">Used in</span> Wheel.me AMRs · rotor-fault study · DWA planner · ExoCam</p>
       </article>
       <article class="skill" data-reveal>
