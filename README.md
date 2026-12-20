@@ -21,7 +21,7 @@ One scrolling page, `index.html`, with a sticky top bar that jumps to each secti
 | Skills | Skill groups tied to projects, a capability matrix, tool marquee |
 | Publications | Manuscripts, journal article and reports with "copy citation", recognition and courses |
 | Services | For clients: service areas and how engagements work |
-| Contact | Email, LinkedIn, GitHub and the four downloadable documents |
+| Contact | Email, LinkedIn, GitHub and the five downloadable documents |
 
 `404.html` is shown for broken links.
 

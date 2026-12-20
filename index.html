@@ -288,6 +288,7 @@
             <li><a href="#skills">Skills, each tied to a project</a></li>
             <li><a href="#work">Projects &amp; case studies</a></li>
             <li><a href="assets/docs/Durgesh_Reddiyar_CV_Robotics.pdf" target="_blank" rel="noopener">Industry CV (PDF)</a></li>
+            <li><a href="assets/docs/Durgesh_Reddiyar_Project_Portfolio.pdf" target="_blank" rel="noopener">Project portfolio (PDF)</a></li>
           </ul>
         </div>
         <div class="persona__panel" role="tabpanel" id="p-client" aria-labelledby="tab-client" hidden>
@@ -309,7 +310,7 @@
       <li data-reveal><b class="count" data-to="85786">85,786</b><span>video frames cleaned by my detection adapter</span></li>
       <li data-reveal><b><span class="count" data-to="818">818</span>K</b><span>detections georeferenced from 4K drone video</span></li>
       <li data-reveal><b><span class="count" data-to="70">70</span> s</b><span>of telemetry lag on factory robots, cut to 1–2 s</span></li>
-      <li data-reveal><b class="count" data-to="7">7</b><span>manuscripts, papers &amp; technical reports</span></li>
+      <li data-reveal><b class="count" data-to="8">8</b><span>manuscripts, papers &amp; technical reports</span></li>
     </ul>
 
     <div class="clients" data-reveal>
@@ -818,8 +819,8 @@
         <div class="card__body">
           <p class="card__meta mono">ASU · Safe Autonomy of CPS · 2021</p>
           <h3 class="card__title">Battery-aware scheduling for a LEO CubeSat</h3>
-          <p class="card__text">CubeSat jobs modelled as priced timed automata with a kinetic battery model, formally verified deadlock-free.</p>
-          <p class="card__result"><span class="mono">Outcome</span> Verified in UPPAAL CORA</p>
+          <p class="card__text">CubeSat jobs modelled as priced timed automata with eclipses and a kinetic battery model, then scheduled by cost-optimal reachability in UPPAAL CORA.</p>
+          <p class="card__result"><span class="mono">Outcome</span> Optimal schedule never enters safe mode (cost 10 vs 92 for greedy)</p>
           <ul class="tags"><li>UPPAAL</li><li>formal methods</li><li>KiBaM</li></ul>
           <button class="card__open" type="button" data-case="case-cubesat">Read case study <svg><use href="#i-arrow"/></svg></button>
         </div>
@@ -829,10 +830,10 @@
           <div class="case__grid">
             <section><h4 class="mono">Challenge</h4><p>A small satellite in low Earth orbit has to run its jobs on a battery that charges in sunlight and drains in eclipse, without ever deadlocking.</p></section>
             <section><h4 class="mono">Approach</h4><ul><li>Modelled the CubeSat as priced timed automata with a kinetic battery model (KiBaM).</li><li>Safe and critical power modes, and guarded jobs (ADCS, UHF radio, camera).</li><li>Simulated and formally verified in UPPAAL CORA.</li></ul></section>
-            <section><h4 class="mono">Outcome</h4><p>A schedule model verified <strong>deadlock-free</strong>.</p></section>
+            <section><h4 class="mono">Outcome</h4><ul><li>Across all <strong>8,928</strong> admissible schedules the model satisfies survival, load shedding, radio mutual exclusion, sunlight-only imaging and bounded recovery from safe mode.</li><li>The cost-optimal schedule <strong>never enters safe mode</strong> (cost 10); a greedy policy spends 23 minutes in it (cost 92).</li><li>A schedule that is optimal under an ideal battery model also triggers safe mode on the kinetic battery model (cost 96): stored charge that isn’t yet available can’t power the loads.</li></ul></section>
           </div>
           <div class="case__foot"><ul class="tags"><li>UPPAAL CORA</li><li>timed automata</li><li>formal verification</li><li>KiBaM</li></ul>
-          <p class="case__links"><a href="https://drive.google.com/drive/folders/1MJ_RP3rN4Gs_ZGmVof9WhLn496CL6hdn?usp=sharing" target="_blank" rel="noopener">Report (PDF) <svg><use href="#i-ext"/></svg></a></p></div>
+          <p class="case__links"><a href="assets/docs/CubeSat_Battery_Aware_Scheduling_IEEE.pdf" target="_blank" rel="noopener">Report (PDF) <svg><use href="#i-ext"/></svg></a></p></div>
         </template>
       </article>
 
@@ -1447,6 +1448,15 @@
           <p class="pub__links"><a href="https://drive.google.com/file/d/1xrg8bhQD8XQW4WfhedGOxwpQOjtixbgj/view?usp=sharing" target="_blank" rel="noopener">PDF <svg><use href="#i-ext"/></svg></a><a href="https://github.com/dee6600/NN-Ikine" target="_blank" rel="noopener">Code <svg><use href="#i-ext"/></svg></a></p>
         </div>
       </li>
+      <li class="pub" data-reveal>
+        <p class="pub__id mono">R5</p>
+        <div class="pub__body">
+          <p class="pub__type mono"><span class="badge">Technical report</span> ASU · CSE 598 Safe Autonomy for Cyber-Physical Systems · 2021, revised 2026</p>
+          <h3>Battery-Aware Scheduling for a Low Earth Orbit CubeSat Using Priced Timed Automata</h3>
+          <p class="pub__auth"><b>D. S. Reddiyar</b></p>
+          <p class="pub__links"><a href="assets/docs/CubeSat_Battery_Aware_Scheduling_IEEE.pdf" target="_blank" rel="noopener">PDF <svg><use href="#i-ext"/></svg></a><a href="#work">Summary</a><button type="button" class="cite" data-cite="D. S. Reddiyar, “Battery-Aware Scheduling for a Low Earth Orbit CubeSat Using Priced Timed Automata,” technical report, CSE 598, Arizona State University, 2021, revised Oct. 2026.">Copy citation <svg><use href="#i-copy"/></svg></button></p>
+        </div>
+      </li>
     </ol>
 
     <div class="extras" data-reveal>
@@ -1506,6 +1516,7 @@
         <a class="doc" href="assets/docs/Durgesh_Reddiyar_Research_CV.pdf" target="_blank" rel="noopener"><svg class="doc__ic"><use href="#i-doc"/></svg><span><b>Research CV</b><small>For professors and research labs</small></span><svg class="doc__dl"><use href="#i-down"/></svg></a>
         <a class="doc" href="assets/docs/Durgesh_Reddiyar_CV_Robotics.pdf" target="_blank" rel="noopener"><svg class="doc__ic"><use href="#i-doc"/></svg><span><b>Industry CV</b><small>For robotics and autonomy teams</small></span><svg class="doc__dl"><use href="#i-down"/></svg></a>
         <a class="doc" href="assets/docs/Durgesh_Reddiyar_CV.pdf" target="_blank" rel="noopener"><svg class="doc__ic"><use href="#i-doc"/></svg><span><b>General CV</b><small>Two pages covering all of my work</small></span><svg class="doc__dl"><use href="#i-down"/></svg></a>
+        <a class="doc" href="assets/docs/Durgesh_Reddiyar_Project_Portfolio.pdf" target="_blank" rel="noopener"><svg class="doc__ic"><use href="#i-doc"/></svg><span><b>Project portfolio</b><small>Seven pages of projects with results</small></span><svg class="doc__dl"><use href="#i-down"/></svg></a>
         <a class="doc" href="assets/docs/Durgesh_Reddiyar_Consulting_Profile.pdf" target="_blank" rel="noopener"><svg class="doc__ic"><use href="#i-doc"/></svg><span><b>Consulting profile</b><small>For clients and R&amp;D contracts</small></span><svg class="doc__dl"><use href="#i-down"/></svg></a>
       </div>
     </div>
