@@ -217,7 +217,7 @@
         <li><b>9,054</b> pre-registered PX4 flights</li>
         <li><b>98% vs 29%</b> missions finished under rotor faults</li>
         <li><b>32,768</b> drones on one GPU in Isaac Lab</li>
-        <li><b>GM</b> safety-team approval for wheel-slip detection</li>
+        <li><b>GM, Stellantis, Webasto, Lear</b> approvals for deployments and safety features</li>
         <li><b>85,786</b> video frames, 37 occupations</li>
         <li><b>818,000</b> detections georeferenced at 6.1 m median error</li>
         <li><b>70 s → 1–2 s</b> robot telemetry latency</li>
@@ -228,7 +228,7 @@
         <li><b>9,054</b> pre-registered PX4 flights</li>
         <li><b>98% vs 29%</b> missions finished under rotor faults</li>
         <li><b>32,768</b> drones on one GPU in Isaac Lab</li>
-        <li><b>GM</b> safety-team approval for wheel-slip detection</li>
+        <li><b>GM, Stellantis, Webasto, Lear</b> approvals for deployments and safety features</li>
         <li><b>85,786</b> video frames, 37 occupations</li>
         <li><b>818,000</b> detections georeferenced at 6.1 m median error</li>
         <li><b>70 s → 1–2 s</b> robot telemetry latency</li>
@@ -282,7 +282,7 @@
         </div>
         <div class="persona__panel" role="tabpanel" id="p-hiring" aria-labelledby="tab-hiring" hidden>
           <p class="persona__lead">Robotics &amp; autonomy engineer with 5+ years of professional experience, two of them in U.S. automotive plants.</p>
-          <p>I led U.S. AMR deployments in live automotive plants, built a wheel-slip safety system approved by the GM safety team, and cut robot telemetry latency from about 70 s to 1–2 s. I work in C++ and Python across ROS 2, PX4, perception and ML.</p>
+          <p>I led U.S. AMR deployments in live automotive plants, won approvals for deployments and safety features from GM, Stellantis, Webasto and Lear, and cut robot telemetry latency from about 70 s to 1–2 s. I work in C++ and Python across ROS 2, PX4, perception and ML.</p>
           <ul class="persona__links">
             <li><a href="#journey">Experience, start to now</a></li>
             <li><a href="#skills">Skills, each tied to a project</a></li>
@@ -370,7 +370,7 @@
           <p class="card__meta mono">Wheel.me · Detroit, USA · 2023–2025</p>
           <h3 class="card__title">Safety &amp; telemetry for autonomous mobile robots</h3>
           <p class="card__text">Led U.S. AMR deployments in live automotive plants, then built the wheel-slip safety system and the fleet telemetry tools the robots needed.</p>
-          <p class="card__result"><span class="mono">Outcome</span> Approved by the General Motors safety team · telemetry 70 s → 1–2 s</p>
+          <p class="card__result"><span class="mono">Outcome</span> Approved by GM, Stellantis, Webasto and Lear · telemetry 70 s → 1–2 s</p>
           <ul class="tags"><li>C++</li><li>Python</li><li>ROS</li><li>LiDAR</li><li>CAN</li><li>MQTT</li><li>AWS Greengrass</li></ul>
           <button class="card__open" type="button" data-case="case-wheelme">Read case study <svg><use href="#i-arrow"/></svg></button>
         </div>
@@ -386,18 +386,20 @@
               <li>Wrote the SOPs for deployments and debugged robots in the field across computer vision, electrical, electronic and mechanical problems.</li>
               <li>Documented the edge cases and failure modes that shaped navigation and deployment, reported technical feedback, challenges and ideas to R&amp;D, and designed mission-level behaviour (mission planning, charging, navigation constraints, safety policies, human–robot interaction) specified in formal logic.</li>
               <li>Built a wheel-slip safety framework that compares LiDAR odometry with wheel odometry and stops the motors when they disagree, and led its edge-case verification.</li>
+              <li>Built overhang detection and avoidance from Intel RealSense voxel data.</li>
               <li>Built two tools on a CAN–ROS–MQTT design: a CAN-bus firmware reporting tool robust to asynchronous subsystem start-up, and reusable telemetry middleware.</li>
               <li>Supported AWS Greengrass fleet management and health monitoring across cloud and on-premise sites; contributed to autonomy-stack architecture in C++ and Python.</li>
             </ul></section>
             <section><h4 class="mono">Outcome</h4><ul>
+              <li>Multiple approvals for deployments and safety features from <strong>General Motors, Stellantis, Webasto and Lear</strong>, including overhang detection and avoidance.</li>
               <li>Wheel-slip framework approved by the <strong>General Motors safety team</strong>.</li>
               <li>Many pilots converted to <strong>commercial orders</strong> and grew to more missions; the Stellantis pilot is one.</li>
               <li>End-to-end telemetry latency from up to about 70 seconds to <strong>1–2 seconds</strong>; firmware version mismatches fixed. Robot debugging and updates got much faster.</li>
               <li>Field failure modes, feedback and ideas turned into navigation, perception and reliability improvements, and fed product development.</li>
             </ul></section>
-            <section><h4 class="mono">Why it matters</h4><p>I’ve taken a perception and fusion feature from prototype to a customer safety sign-off, on robots working next to people in production. This field work is also where my interest in failure-aware autonomy comes from.</p></section>
+            <section><h4 class="mono">Why it matters</h4><p>I’ve taken safety features from prototype to sign-off by customers including GM, Stellantis, Webasto and Lear, on robots working next to people in production. This field work is also where my interest in failure-aware autonomy comes from.</p></section>
           </div>
-          <div class="case__foot"><ul class="tags"><li>C++</li><li>Python</li><li>ROS</li><li>visual SLAM (RTAB-Map)</li><li>AprilTags</li><li>LiDAR odometry</li><li>sensor fusion</li><li>CAN</li><li>MQTT</li><li>AWS Greengrass</li><li>formal specification</li></ul>
+          <div class="case__foot"><ul class="tags"><li>C++</li><li>Python</li><li>ROS</li><li>visual SLAM (RTAB-Map)</li><li>AprilTags</li><li>Intel RealSense voxels</li><li>LiDAR odometry</li><li>sensor fusion</li><li>CAN</li><li>MQTT</li><li>AWS Greengrass</li><li>formal specification</li></ul>
           <p class="case__links"><a href="https://wheel.me" target="_blank" rel="noopener">wheel.me <svg><use href="#i-ext"/></svg></a></p></div>
         </template>
       </article>
@@ -1263,8 +1265,8 @@
           <h3>Robotics Engineer</h3>
           <p class="tl__org">Wheel.me, Detroit, USA</p>
           <p class="tl__ch"><span class="mono">Challenge</span> Contacts a 2D LiDAR missed, wrong firmware versions and late telemetry on robots in production.</p>
-          <p>Built the wheel-slip safety framework, a firmware reporting tool and CAN–ROS–MQTT telemetry middleware; contributed to autonomy-stack architecture.</p>
-          <p class="tl__out"><span class="mono">Outcome</span> GM safety-team approval · telemetry latency 70 s → 1–2 s</p>
+          <p>Built the wheel-slip safety framework, RealSense voxel-based overhang detection and avoidance, a firmware reporting tool and CAN–ROS–MQTT telemetry middleware; contributed to autonomy-stack architecture.</p>
+          <p class="tl__out"><span class="mono">Outcome</span> Approvals from GM, Stellantis, Webasto and Lear · telemetry latency 70 s → 1–2 s</p>
         </div>
       </li>
 
